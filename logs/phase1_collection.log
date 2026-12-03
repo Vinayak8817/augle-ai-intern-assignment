@@ -1,0 +1,71 @@
+2026-12-03 15:00:09 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AIndustrial_robots
+2026-12-03 15:00:10 | INFO     | collect_and_annotate | Discovered 80 candidate file pages so far.
+2026-12-03 15:00:10 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AKUKA_robots
+2026-12-03 15:00:11 | INFO     | collect_and_annotate | Discovered 203 candidate file pages so far.
+2026-12-03 15:00:11 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AABB_robots
+2026-12-03 15:00:12 | INFO     | collect_and_annotate | Discovered 232 candidate file pages so far.
+2026-12-03 15:00:12 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AFANUC_robots
+2026-12-03 15:00:13 | INFO     | collect_and_annotate | Discovered 232 candidate file pages so far.
+2026-12-03 15:00:13 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ARobotic_arms
+2026-12-03 15:00:14 | INFO     | collect_and_annotate | Discovered 232 candidate file pages so far.
+2026-12-03 15:00:14 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AWelding_robots
+2026-12-03 15:00:15 | INFO     | collect_and_annotate | Discovered 277 candidate file pages so far.
+2026-12-03 15:00:15 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AUniversal_Robots
+2026-12-03 15:00:16 | INFO     | collect_and_annotate | Discovered 292 candidate file pages so far.
+2026-12-03 15:00:16 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AYaskawa_Motoman_robots
+2026-12-03 15:00:16 | INFO     | collect_and_annotate | Discovered 292 candidate file pages so far.
+2026-12-03 15:00:17 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AArticulated_robots
+2026-12-03 15:00:17 | INFO     | collect_and_annotate | Discovered 292 candidate file pages so far.
+2026-12-03 15:00:18 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3APalletizing_robots
+2026-12-03 15:00:18 | INFO     | collect_and_annotate | Discovered 292 candidate file pages so far.
+2026-12-03 15:00:19 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ASCARA_robots
+2026-12-03 15:00:20 | INFO     | collect_and_annotate | Discovered 292 candidate file pages so far.
+2026-12-03 15:00:20 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ADelta_robots
+2026-12-03 15:00:21 | INFO     | collect_and_annotate | Discovered 302 candidate file pages so far.
+2026-12-03 15:00:22 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ACollaborative_robots
+2026-12-03 15:00:23 | INFO     | collect_and_annotate | Discovered 302 candidate file pages so far.
+2026-12-03 15:00:23 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ARobot_hands
+2026-12-03 15:00:25 | INFO     | collect_and_annotate | Discovered 320 candidate file pages so far.
+2026-12-03 15:00:25 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3ARobots_in_automobile_manufacturing
+2026-12-03 15:00:26 | INFO     | collect_and_annotate | Discovered 320 candidate file pages so far.
+2026-12-03 15:00:26 | INFO     | collect_and_annotate | Playwright visiting category: https://commons.wikimedia.org/wiki/Category%3AAutomated_manufacturing
+2026-12-03 15:00:27 | INFO     | collect_and_annotate | Discovered 320 candidate file pages so far.
+2026-12-03 15:00:28 | INFO     | collect_and_annotate | Playwright searching Wikimedia MediaSearch: industrial robotic arm
+2026-12-03 15:00:34 | INFO     | collect_and_annotate | Total candidate pages after 'industrial robotic arm': 371
+2026-12-03 15:00:48 | INFO     | collect_and_annotate | Collected 10 / 185 valid high-res images.
+2026-12-03 15:01:12 | INFO     | collect_and_annotate | Collected 20 / 185 valid high-res images.
+2026-12-03 15:01:46 | INFO     | collect_and_annotate | Collected 30 / 185 valid high-res images.
+2026-12-03 15:02:25 | INFO     | collect_and_annotate | Collected 40 / 185 valid high-res images.
+2026-12-03 15:02:54 | INFO     | collect_and_annotate | Collected 50 / 185 valid high-res images.
+2026-12-03 15:03:15 | INFO     | collect_and_annotate | Collected 60 / 185 valid high-res images.
+2026-12-03 15:03:39 | INFO     | collect_and_annotate | Collected 70 / 185 valid high-res images.
+2026-12-03 15:04:48 | INFO     | collect_and_annotate | Collected 80 / 185 valid high-res images.
+2026-12-03 15:05:11 | INFO     | collect_and_annotate | Collected 90 / 185 valid high-res images.
+2026-12-03 15:05:31 | INFO     | collect_and_annotate | Collected 100 / 185 valid high-res images.
+2026-12-03 15:06:46 | INFO     | collect_and_annotate | Collected 110 / 185 valid high-res images.
+2026-12-03 15:07:32 | INFO     | collect_and_annotate | Collected 120 / 185 valid high-res images.
+2026-12-03 15:08:22 | INFO     | collect_and_annotate | Collected 130 / 185 valid high-res images.
+2026-12-03 15:08:44 | INFO     | collect_and_annotate | Collected 140 / 185 valid high-res images.
+2026-12-03 15:09:20 | INFO     | collect_and_annotate | Collected 150 / 185 valid high-res images.
+2026-12-03 15:10:06 | INFO     | collect_and_annotate | Collected 160 / 185 valid high-res images.
+2026-12-03 15:10:47 | INFO     | collect_and_annotate | Collected 170 / 185 valid high-res images.
+2026-12-03 15:11:28 | INFO     | collect_and_annotate | Collected 180 / 185 valid high-res images.
+2026-12-03 15:11:41 | INFO     | collect_and_annotate | Collected 185 / 185 valid high-res images.
+2026-12-03 15:11:42 | INFO     | collect_and_annotate | Saved collection manifest (185 images) to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\raw\collection_manifest.json
+2026-12-03 15:11:46 | INFO     | collect_and_annotate | Verified 185 valid high-resolution images in C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\raw
+2026-12-03 15:11:48 | INFO     | collect_and_annotate | Loading Grounding DINO (IDEA-Research/grounding-dino-tiny) on device=cuda...
+2026-12-03 15:14:16 | INFO     | collect_and_annotate | Loading SAM (facebook/sam-vit-base) on device=cuda...
+2026-12-03 15:18:32 | INFO     | collect_and_annotate | Auto-annotation complete: 185 annotated images (0 skipped with 0 valid detections), 603 annotations.
+2026-12-03 15:18:32 | INFO     | collect_and_annotate | Saved COCO JSON to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\annotations\instances_robarm.json and audit metadata to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\annotations\annotation_audit.json
+2026-12-03 15:18:32 | INFO     | collect_and_annotate | COCO Validation: valid=True | images=185 | annotations=603 | categories={'robotic_arm': 285, 'robotic_gripper': 112, 'control_cabinet': 206}
+2026-12-03 15:18:33 | INFO     | collect_and_annotate | Leak-free split created -> train: 149 imgs / 479 anns (C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\splits\train.json), val: 36 imgs / 124 anns (C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\splits\val.json)
+2026-12-03 15:18:33 | INFO     | collect_and_annotate | Saved 12 sample annotation visualizations to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\outputs\sample_annotations
+2026-12-03 15:20:38 | INFO     | collect_and_annotate | Loaded existing manifest with 185 images.
+2026-12-03 15:20:40 | INFO     | collect_and_annotate | Verified 185 valid high-resolution images in C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\raw
+2026-12-03 15:20:43 | INFO     | collect_and_annotate | Loading Grounding DINO (IDEA-Research/grounding-dino-tiny) on device=cuda...
+2026-12-03 15:20:45 | INFO     | collect_and_annotate | Loading SAM (facebook/sam-vit-base) on device=cuda...
+2026-12-03 15:23:26 | INFO     | collect_and_annotate | Auto-annotation complete: 182 annotated images (3 skipped with 0 valid detections), 476 annotations.
+2026-12-03 15:23:26 | INFO     | collect_and_annotate | Saved COCO JSON to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\annotations\instances_robarm.json and audit metadata to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\annotations\annotation_audit.json
+2026-12-03 15:23:26 | INFO     | collect_and_annotate | COCO Validation: valid=True | images=182 | annotations=476 | categories={'robotic_arm': 226, 'robotic_gripper': 105, 'control_cabinet': 145}
+2026-12-03 15:23:26 | INFO     | collect_and_annotate | Leak-free split created -> train: 145 imgs / 378 anns (C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\splits\train.json), val: 37 imgs / 98 anns (C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\splits\val.json)
+2026-12-03 15:23:26 | INFO     | collect_and_annotate | Saved 11 sample annotation visualizations to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\outputs\sample_annotations

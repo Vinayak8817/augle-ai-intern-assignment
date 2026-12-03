@@ -1,0 +1,1181 @@
+{
+  "benchmark_queries": [
+    {
+      "question": "How many images are present in the dataset?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: dataset_splits, dataset_overview, image_batch_19.\n- Dataset Summary (`parse_coco_summary`): 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet), avg 2.615 annotations/image, schema_valid=True.",
+      "tool_calls": [
+        {
+          "tool": "parse_coco_summary",
+          "arguments": {},
+          "output": {
+            "coco_file": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+            "total_images": 182,
+            "total_annotations": 476,
+            "total_categories": 3,
+            "categories": [
+              "robotic_arm",
+              "robotic_gripper",
+              "control_cabinet"
+            ],
+            "avg_annotations_per_image": 2.615,
+            "images_with_zero_annotations": 0,
+            "schema_valid": true,
+            "schema_errors": [],
+            "schema_warnings": []
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "dataset_splits",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\train.json | C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\val.json",
+          "score": 0.5847,
+          "text": "Dataset Train/Val Splits: train=145 images / 378 annotations; val=37 images / 98 annotations."
+        },
+        {
+          "chunk_id": "dataset_overview",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.5704,
+          "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+        },
+        {
+          "chunk_id": "image_batch_19",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3978,
+          "text": "Image Annotation Batch: img_id=181 robarm_0184.jpg (1280x880): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.49, 0.41] | img_id=182 robarm_0185.jpg (1280x850): 1 anns ['robotic_gripper'], scores=[0.28]"
+        },
+        {
+          "chunk_id": "image_batch_1",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3654,
+          "text": "Image Annotation Batch: img_id=1 robarm_0001.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.41] | img_id=2 robarm_0002.jpg (1280x970): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.39, 0.38, 0.33] | img_id=3 robarm_0003.jpg (960x623): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.37, 0.29, 0.29, 0.29, 0.29] | img_id=4 robarm_0004.jpg (900x808): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.53, 0.36] | img_id=5 robarm_0005.jpg (1280x720): 3 anns ['control_cabinet', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.33, 0.3] | img_id=6 robarm_0006.jpg (660x440): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.45, 0.39] | img_id=7 robarm_0007.jpg (960x480): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.4, 0.29, 0.34, 0.28, 0.34] | img_id=8 robarm_0008.jpg (960x480): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.47, 0.38] | img_id=9 robarm_0009.jpg (960x480): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.33, 0.36] | img_id=10 robarm_0010.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.47, 0.38, 0.31]"
+        },
+        {
+          "chunk_id": "image_batch_11",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3611,
+          "text": "Image Annotation Batch: img_id=101 robarm_0102.jpg (1280x960): 1 anns ['robotic_gripper'], scores=[0.29] | img_id=102 robarm_0103.jpg (1280x917): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.44, 0.31, 0.57] | img_id=103 robarm_0104.jpg (1280x756): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.38, 0.3, 0.69] | img_id=104 robarm_0105.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.31, 0.83] | img_id=105 robarm_0106.jpg (1280x819): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.31, 0.49] | img_id=106 robarm_0107.jpg (1280x836): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.38, 0.36, 0.37, 0.35] | img_id=107 robarm_0108.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.31] | img_id=108 robarm_0109.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.36, 0.31] | img_id=109 robarm_0110.jpg (1280x854): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.37, 0.34, 0.45, 0.29] | img_id=110 robarm_0111.jpg (960x661): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.36, 0.31, 0.32, 0.46, 0.37]"
+        },
+        {
+          "chunk_id": "bbox_geometry_outliers",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3566,
+          "text": "Bounding Box Statistics: total boxes=476, pixel area min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes (<400.0 px or <0.50% area): 10. Suspiciously large boxes (>92% image): 2. Extreme aspect ratio (>8:1): 0."
+        }
+      ]
+    },
+    {
+      "question": "Which category has the highest number of annotations?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: dataset_overview, class_distribution, dataset_splits.\n- Class Distribution (`analyze_class_distribution`): robotic_arm: 226 (47.48%), control_cabinet: 145 (30.46%), robotic_gripper: 105 (22.06%). Highest category is `robotic_arm` (226 annotations). Imbalance ratio=2.152, normalized_entropy=0.955, balanced=False.",
+      "tool_calls": [
+        {
+          "tool": "analyze_class_distribution",
+          "arguments": {},
+          "output": {
+            "total_annotations": 476,
+            "highest_category": "robotic_arm",
+            "highest_count": 226,
+            "imbalance_ratio_max_to_min": 2.152,
+            "normalized_entropy": 0.955,
+            "is_balanced": false,
+            "distribution": [
+              {
+                "category": "robotic_arm",
+                "count": 226,
+                "percentage": 47.48
+              },
+              {
+                "category": "control_cabinet",
+                "count": 145,
+                "percentage": 30.46
+              },
+              {
+                "category": "robotic_gripper",
+                "count": 105,
+                "percentage": 22.06
+              }
+            ]
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "dataset_overview",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.5934,
+          "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+        },
+        {
+          "chunk_id": "class_distribution",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.5356,
+          "text": "Category Class Distribution: robotic_arm: 226 (47.48%); control_cabinet: 145 (30.46%); robotic_gripper: 105 (22.06%). Highest annotation category: robotic_arm (226). Imbalance ratio (max/min): 2.152. Normalized entropy: 0.955. Balanced: False."
+        },
+        {
+          "chunk_id": "dataset_splits",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\train.json | C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\val.json",
+          "score": 0.4337,
+          "text": "Dataset Train/Val Splits: train=145 images / 378 annotations; val=37 images / 98 annotations."
+        },
+        {
+          "chunk_id": "annotation_quality_audit",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.4289,
+          "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+        },
+        {
+          "chunk_id": "image_batch_19",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3331,
+          "text": "Image Annotation Batch: img_id=181 robarm_0184.jpg (1280x880): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.49, 0.41] | img_id=182 robarm_0185.jpg (1280x850): 1 anns ['robotic_gripper'], scores=[0.28]"
+        },
+        {
+          "chunk_id": "image_batch_1",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3019,
+          "text": "Image Annotation Batch: img_id=1 robarm_0001.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.41] | img_id=2 robarm_0002.jpg (1280x970): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.39, 0.38, 0.33] | img_id=3 robarm_0003.jpg (960x623): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.37, 0.29, 0.29, 0.29, 0.29] | img_id=4 robarm_0004.jpg (900x808): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.53, 0.36] | img_id=5 robarm_0005.jpg (1280x720): 3 anns ['control_cabinet', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.33, 0.3] | img_id=6 robarm_0006.jpg (660x440): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.45, 0.39] | img_id=7 robarm_0007.jpg (960x480): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.4, 0.29, 0.34, 0.28, 0.34] | img_id=8 robarm_0008.jpg (960x480): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.47, 0.38] | img_id=9 robarm_0009.jpg (960x480): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.33, 0.36] | img_id=10 robarm_0010.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.47, 0.38, 0.31]"
+        }
+      ]
+    },
+    {
+      "question": "Are there suspiciously small bounding boxes?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: bbox_geometry_outliers, small_bbox_samples, annotation_quality_audit.\n- Bounding Box Stats (`compute_bbox_statistics_and_outliers`): 476 boxes; area(px^2) min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes: 10 (thresh: <400.0 px^2 or <0.50% of image); suspiciously large (>92%): 2; extreme aspect ratio (>8:1): 0.\n  Smallest examples: ann#113 (robarm_0041.jpg, robotic_gripper, 2163.83px^2, 0.1241%); ann#99 (robarm_0034.jpg, robotic_gripper, 1578.67px^2, 0.1444%); ann#442 (robarm_0167.jpg, robotic_gripper, 2555.9px^2, 0.2341%).",
+      "tool_calls": [
+        {
+          "tool": "compute_bbox_statistics_and_outliers",
+          "arguments": {},
+          "output": {
+            "total_boxes": 476,
+            "thresholds": {
+              "small_pixel_threshold": 400.0,
+              "small_area_ratio_threshold": 0.005
+            },
+            "area_px_stats": {
+              "min": 1578.67,
+              "median": 149432.44,
+              "mean": 230449.41,
+              "max": 1309992.01
+            },
+            "relative_area_pct_stats": {
+              "min": 0.1241,
+              "mean": 20.692,
+              "max": 94.166
+            },
+            "suspiciously_small_count": 10,
+            "suspiciously_small_samples": [
+              {
+                "annotation_id": 113,
+                "image_id": 41,
+                "file_name": "robarm_0041.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  695.5,
+                  1231.6,
+                  56.6,
+                  38.2
+                ],
+                "bbox_area_px": 2163.83,
+                "relative_area_pct": 0.1241,
+                "aspect_ratio": 1.48
+              },
+              {
+                "annotation_id": 99,
+                "image_id": 34,
+                "file_name": "robarm_0034.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  305.1,
+                  584.0,
+                  44.3,
+                  35.7
+                ],
+                "bbox_area_px": 1578.67,
+                "relative_area_pct": 0.1444,
+                "aspect_ratio": 1.24
+              },
+              {
+                "annotation_id": 442,
+                "image_id": 165,
+                "file_name": "robarm_0167.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  374.6,
+                  428.5,
+                  44.6,
+                  57.3
+                ],
+                "bbox_area_px": 2555.9,
+                "relative_area_pct": 0.2341,
+                "aspect_ratio": 1.29
+              },
+              {
+                "annotation_id": 125,
+                "image_id": 45,
+                "file_name": "robarm_0046.jpg",
+                "category": "control_cabinet",
+                "bbox": [
+                  950.0,
+                  319.0,
+                  96.8,
+                  40.7
+                ],
+                "bbox_area_px": 3940.88,
+                "relative_area_pct": 0.2614,
+                "aspect_ratio": 2.38
+              },
+              {
+                "annotation_id": 459,
+                "image_id": 174,
+                "file_name": "robarm_0177.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  264.4,
+                  525.1,
+                  44.4,
+                  44.5
+                ],
+                "bbox_area_px": 1974.91,
+                "relative_area_pct": 0.3227,
+                "aspect_ratio": 1.0
+              },
+              {
+                "annotation_id": 202,
+                "image_id": 74,
+                "file_name": "robarm_0075.jpg",
+                "category": "control_cabinet",
+                "bbox": [
+                  613.6,
+                  240.2,
+                  46.1,
+                  50.9
+                ],
+                "bbox_area_px": 2343.63,
+                "relative_area_pct": 0.3826,
+                "aspect_ratio": 1.1
+              },
+              {
+                "annotation_id": 456,
+                "image_id": 172,
+                "file_name": "robarm_0175.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  367.6,
+                  311.1,
+                  45.1,
+                  115.6
+                ],
+                "bbox_area_px": 5207.13,
+                "relative_area_pct": 0.4238,
+                "aspect_ratio": 2.56
+              },
+              {
+                "annotation_id": 476,
+                "image_id": 182,
+                "file_name": "robarm_0185.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  721.3,
+                  469.1,
+                  75.5,
+                  62.3
+                ],
+                "bbox_area_px": 4704.67,
+                "relative_area_pct": 0.4324,
+                "aspect_ratio": 1.21
+              },
+              {
+                "annotation_id": 199,
+                "image_id": 73,
+                "file_name": "robarm_0074.jpg",
+                "category": "control_cabinet",
+                "bbox": [
+                  634.4,
+                  241.3,
+                  49.3,
+                  54.6
+                ],
+                "bbox_area_px": 2690.85,
+                "relative_area_pct": 0.4393,
+                "aspect_ratio": 1.11
+              },
+              {
+                "annotation_id": 388,
+                "image_id": 147,
+                "file_name": "robarm_0149.jpg",
+                "category": "robotic_gripper",
+                "bbox": [
+                  460.5,
+                  516.9,
+                  72.2,
+                  70.8
+                ],
+                "bbox_area_px": 5113.2,
+                "relative_area_pct": 0.4854,
+                "aspect_ratio": 1.02
+              }
+            ],
+            "suspiciously_large_count": 2,
+            "suspiciously_large_samples": [
+              {
+                "annotation_id": 206,
+                "image_id": 76,
+                "file_name": "robarm_0077.jpg",
+                "category": "robotic_arm",
+                "bbox": [
+                  20.7,
+                  9.8,
+                  930.5,
+                  1054.1
+                ],
+                "bbox_area_px": 980831.98,
+                "relative_area_pct": 94.1659,
+                "aspect_ratio": 1.13
+              },
+              {
+                "annotation_id": 399,
+                "image_id": 151,
+                "file_name": "robarm_0153.jpg",
+                "category": "robotic_arm",
+                "bbox": [
+                  46.8,
+                  22.4,
+                  908.7,
+                  1247.6
+                ],
+                "bbox_area_px": 1133693.04,
+                "relative_area_pct": 92.2602,
+                "aspect_ratio": 1.37
+              }
+            ],
+            "extreme_aspect_ratio_count": 0,
+            "extreme_aspect_ratio_samples": []
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "bbox_geometry_outliers",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.6956,
+          "text": "Bounding Box Statistics: total boxes=476, pixel area min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes (<400.0 px or <0.50% area): 10. Suspiciously large boxes (>92% image): 2. Extreme aspect ratio (>8:1): 0."
+        },
+        {
+          "chunk_id": "small_bbox_samples",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.597,
+          "text": "Suspiciously Small Bounding Box Samples: ann_id=113 (robarm_0041.jpg, robotic_gripper, area=2163.83px, 0.1241%); ann_id=99 (robarm_0034.jpg, robotic_gripper, area=1578.67px, 0.1444%); ann_id=442 (robarm_0167.jpg, robotic_gripper, area=2555.9px, 0.2341%); ann_id=125 (robarm_0046.jpg, control_cabinet, area=3940.88px, 0.2614%); ann_id=459 (robarm_0177.jpg, robotic_gripper, area=1974.91px, 0.3227%); ann_id=202 (robarm_0075.jpg, control_cabinet, area=2343.63px, 0.3826%); ann_id=456 (robarm_0175.jpg, robotic_gripper, area=5207.13px, 0.4238%); ann_id=476 (robarm_0185.jpg, robotic_gripper, area=4704.67px, 0.4324%); ann_id=199 (robarm_0074.jpg, control_cabinet, area=2690.85px, 0.4393%); ann_id=388 (robarm_0149.jpg, robotic_gripper, area=5113.2px, 0.4854%)."
+        },
+        {
+          "chunk_id": "annotation_quality_audit",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.3575,
+          "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+        },
+        {
+          "chunk_id": "dataset_overview",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.1896,
+          "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+        },
+        {
+          "chunk_id": "image_batch_6",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.1758,
+          "text": "Image Annotation Batch: img_id=51 robarm_0052.jpg (960x675): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.42, 0.29, 0.31, 0.31, 0.37, 0.33] | img_id=52 robarm_0053.jpg (1280x959): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.45, 0.37, 0.31, 0.56, 0.42] | img_id=53 robarm_0054.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.38] | img_id=54 robarm_0055.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.32, 0.29, 0.52] | img_id=55 robarm_0056.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.39, 0.28, 0.31] | img_id=56 robarm_0057.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.38, 0.3, 0.31] | img_id=57 robarm_0058.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.32, 0.3, 0.29, 0.58] | img_id=58 robarm_0059.jpg (1280x852): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.38, 0.29] | img_id=59 robarm_0060.jpg (1280x885): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.34, 0.33, 0.73] | img_id=60 robarm_0061.jpg (1280x852): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.36, 0.6]"
+        },
+        {
+          "chunk_id": "image_batch_8",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.1677,
+          "text": "Image Annotation Batch: img_id=71 robarm_0072.jpg (960x638): 4 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.48, 0.33, 0.3, 0.38] | img_id=72 robarm_0073.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.63, 0.34, 0.52] | img_id=73 robarm_0074.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.47, 0.28, 0.56] | img_id=74 robarm_0075.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.47, 0.33, 0.46] | img_id=75 robarm_0076.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.51, 0.3, 0.28] | img_id=76 robarm_0077.jpg (960x1085): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.51, 0.42, 0.38] | img_id=77 robarm_0078.jpg (1280x764): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.31, 0.55] | img_id=78 robarm_0079.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.29, 0.3, 0.38] | img_id=79 robarm_0080.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.3] | img_id=80 robarm_0081.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.37, 0.3]"
+        }
+      ]
+    },
+    {
+      "question": "Is the dataset class distribution balanced?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: class_distribution, dataset_splits, dataset_overview.\n- Class Distribution (`analyze_class_distribution`): robotic_arm: 226 (47.48%), control_cabinet: 145 (30.46%), robotic_gripper: 105 (22.06%). Highest category is `robotic_arm` (226 annotations). Imbalance ratio=2.152, normalized_entropy=0.955, balanced=False.",
+      "tool_calls": [
+        {
+          "tool": "analyze_class_distribution",
+          "arguments": {},
+          "output": {
+            "total_annotations": 476,
+            "highest_category": "robotic_arm",
+            "highest_count": 226,
+            "imbalance_ratio_max_to_min": 2.152,
+            "normalized_entropy": 0.955,
+            "is_balanced": false,
+            "distribution": [
+              {
+                "category": "robotic_arm",
+                "count": 226,
+                "percentage": 47.48
+              },
+              {
+                "category": "control_cabinet",
+                "count": 145,
+                "percentage": 30.46
+              },
+              {
+                "category": "robotic_gripper",
+                "count": 105,
+                "percentage": 22.06
+              }
+            ]
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "class_distribution",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.4651,
+          "text": "Category Class Distribution: robotic_arm: 226 (47.48%); control_cabinet: 145 (30.46%); robotic_gripper: 105 (22.06%). Highest annotation category: robotic_arm (226). Imbalance ratio (max/min): 2.152. Normalized entropy: 0.955. Balanced: False."
+        },
+        {
+          "chunk_id": "dataset_splits",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\train.json | C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\val.json",
+          "score": 0.3443,
+          "text": "Dataset Train/Val Splits: train=145 images / 378 annotations; val=37 images / 98 annotations."
+        },
+        {
+          "chunk_id": "dataset_overview",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.2521,
+          "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+        },
+        {
+          "chunk_id": "bbox_geometry_outliers",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.2048,
+          "text": "Bounding Box Statistics: total boxes=476, pixel area min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes (<400.0 px or <0.50% area): 10. Suspiciously large boxes (>92% image): 2. Extreme aspect ratio (>8:1): 0."
+        },
+        {
+          "chunk_id": "training_epochs_6_to_10",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.1579,
+          "text": "Training Epoch History: ep6: tr_loss=18.58793, val_loss=326.88004, mAP50=0.0029, mIoU=0.6205, lr=0.0009904 | ep7: tr_loss=16.84751, val_loss=25.51922, mAP50=0.0029, mIoU=0.5207, lr=0.0009785 | ep8: tr_loss=14.77773, val_loss=47.1423, mAP50=0.0108, mIoU=0.5709, lr=0.0009619 | ep9: tr_loss=14.52265, val_loss=13.46187, mAP50=0.0131, mIoU=0.5504, lr=0.000941 | ep10: tr_loss=13.11213, val_loss=13.38188, mAP50=0.0049, mIoU=0.5938, lr=0.0009157"
+        },
+        {
+          "chunk_id": "annotation_quality_audit",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.1564,
+          "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+        }
+      ]
+    },
+    {
+      "question": "What was the training loss during the final epoch?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: training_epochs_31_to_32, training_epochs_26_to_30, training_epochs_21_to_25.\n- Training Metrics (`analyze_training_metrics`): completed 32 epochs (early_stopped=True). Final epoch (32): train_loss=10.5712, val_loss=11.94853, val_mAP50=0.0932, val_mean_iou=0.6801. Best checkpoint at epoch 24: val_loss=11.5629, val_mAP50=0.0604.",
+      "tool_calls": [
+        {
+          "tool": "analyze_training_metrics",
+          "arguments": {},
+          "output": {
+            "device": "cuda",
+            "architecture": {
+              "model_name": "RoboticArmDetector (Custom 2-Scale Residual-SE FPN)",
+              "total_parameters": 7245088,
+              "trainable_parameters": 7245088,
+              "conv2d_layers": 56,
+              "residual_blocks": 9,
+              "base_channels": 32,
+              "num_classes": 3,
+              "strides": [
+                16,
+                32
+              ]
+            },
+            "epochs_completed": 32,
+            "early_stopped": true,
+            "best_epoch": 24,
+            "best_val_loss": 11.5629,
+            "final_epoch_metrics": {
+              "epoch": 32,
+              "lr": 3.81e-05,
+              "train_loss": 10.5712,
+              "train_obj_loss": 1.82772,
+              "train_box_loss": 0.94442,
+              "train_cls_loss": 1.46245,
+              "val_loss": 11.94853,
+              "val_obj_loss": 2.05781,
+              "val_box_loss": 1.05537,
+              "val_cls_loss": 1.70405,
+              "val_mAP50": 0.0932,
+              "val_precision": 0.3191,
+              "val_recall": 0.1531,
+              "val_f1": 0.2069,
+              "val_mean_iou": 0.6801,
+              "epoch_time_sec": 3.73
+            },
+            "best_epoch_metrics": {
+              "epoch": 24,
+              "lr": 0.0003087,
+              "train_loss": 10.94106,
+              "train_obj_loss": 1.91289,
+              "train_box_loss": 0.948,
+              "train_cls_loss": 1.58352,
+              "val_loss": 11.5629,
+              "val_obj_loss": 1.9334,
+              "val_box_loss": 1.0333,
+              "val_cls_loss": 1.68639,
+              "val_mAP50": 0.0604,
+              "val_precision": 0.3333,
+              "val_recall": 0.1429,
+              "val_f1": 0.2,
+              "val_mean_iou": 0.6633,
+              "epoch_time_sec": 3.8
+            },
+            "train_loss_reduction": 60.185,
+            "val_loss_reduction": 3.8957,
+            "final_generalization_gap": 1.3773,
+            "total_training_time_sec": 136.41
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "training_epochs_31_to_32",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.7613,
+          "text": "Training Epoch History: ep31: tr_loss=10.62327, val_loss=11.86891, mAP50=0.0959, mIoU=0.6754, lr=5.9e-05 | ep32: tr_loss=10.5712, val_loss=11.94853, mAP50=0.0932, mIoU=0.6801, lr=3.81e-05"
+        },
+        {
+          "chunk_id": "training_epochs_26_to_30",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.6902,
+          "text": "Training Epoch History: ep26: tr_loss=11.08225, val_loss=11.70186, mAP50=0.0998, mIoU=0.6478, lr=0.0002222 | ep27: tr_loss=10.47737, val_loss=12.05065, mAP50=0.0795, mIoU=0.635, lr=0.0001828 | ep28: tr_loss=10.91233, val_loss=12.18934, mAP50=0.0577, mIoU=0.708, lr=0.0001464 | ep29: tr_loss=11.07616, val_loss=12.19548, mAP50=0.0719, mIoU=0.6466, lr=0.0001135 | ep30: tr_loss=10.25756, val_loss=12.1256, mAP50=0.0719, mIoU=0.689, lr=8.43e-05"
+        },
+        {
+          "chunk_id": "training_epochs_21_to_25",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.6719,
+          "text": "Training Epoch History: ep21: tr_loss=11.31154, val_loss=12.05824, mAP50=0.0779, mIoU=0.6647, lr=0.000451 | ep22: tr_loss=11.37384, val_loss=11.88164, mAP50=0.03, mIoU=0.6215, lr=0.0004025 | ep23: tr_loss=10.98289, val_loss=11.78153, mAP50=0.047, mIoU=0.648, lr=0.0003549 | ep24: tr_loss=10.94106, val_loss=11.5629, mAP50=0.0604, mIoU=0.6633, lr=0.0003087 | ep25: tr_loss=10.83576, val_loss=11.85903, mAP50=0.0708, mIoU=0.6172, lr=0.0002643"
+        },
+        {
+          "chunk_id": "training_epochs_6_to_10",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.6692,
+          "text": "Training Epoch History: ep6: tr_loss=18.58793, val_loss=326.88004, mAP50=0.0029, mIoU=0.6205, lr=0.0009904 | ep7: tr_loss=16.84751, val_loss=25.51922, mAP50=0.0029, mIoU=0.5207, lr=0.0009785 | ep8: tr_loss=14.77773, val_loss=47.1423, mAP50=0.0108, mIoU=0.5709, lr=0.0009619 | ep9: tr_loss=14.52265, val_loss=13.46187, mAP50=0.0131, mIoU=0.5504, lr=0.000941 | ep10: tr_loss=13.11213, val_loss=13.38188, mAP50=0.0049, mIoU=0.5938, lr=0.0009157"
+        },
+        {
+          "chunk_id": "training_epochs_1_to_5",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.6684,
+          "text": "Training Epoch History: ep1: tr_loss=70.75625, val_loss=15.84422, mAP50=0.0024, mIoU=0.5556, lr=0.0003333 | ep2: tr_loss=27.10365, val_loss=643.45892, mAP50=0.0057, mIoU=0.5473, lr=0.0006667 | ep3: tr_loss=22.51013, val_loss=18.6217, mAP50=0.0115, mIoU=0.5817, lr=0.001 | ep4: tr_loss=20.54958, val_loss=17.27578, mAP50=0.0049, mIoU=0.5474, lr=0.001 | ep5: tr_loss=19.90273, val_loss=283.61486, mAP50=0.0011, mIoU=0.5555, lr=0.0009976"
+        },
+        {
+          "chunk_id": "training_epochs_11_to_15",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+          "score": 0.6655,
+          "text": "Training Epoch History: ep11: tr_loss=13.31932, val_loss=17.98959, mAP50=0.0255, mIoU=0.6419, lr=0.0008865 | ep12: tr_loss=12.98737, val_loss=14.12502, mAP50=0.0109, mIoU=0.6447, lr=0.0008536 | ep13: tr_loss=13.32018, val_loss=15.6083, mAP50=0.0148, mIoU=0.6487, lr=0.0008172 | ep14: tr_loss=12.65715, val_loss=15.15481, mAP50=0.0118, mIoU=0.6781, lr=0.0007778 | ep15: tr_loss=12.33083, val_loss=13.05379, mAP50=0.0398, mIoU=0.5909, lr=0.0007357"
+        }
+      ]
+    },
+    {
+      "question": "Are there any potential annotation errors?",
+      "provider": "grounded-tool-router-fallback",
+      "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: annotation_quality_audit, dataset_overview, dataset_splits.\n- Annotation Quality (`audit_annotation_quality`): duplicate_overlaps(IoU>=0.75)=0, low_confidence(<0.35)=223, suspiciously_small=10, suspiciously_large=2, missing_segmentations=0, zero_annotation_images=0.",
+      "tool_calls": [
+        {
+          "tool": "audit_annotation_quality",
+          "arguments": {},
+          "output": {
+            "total_images": 182,
+            "total_annotations": 476,
+            "images_with_zero_annotations": 0,
+            "missing_segmentation_count": 0,
+            "low_confidence_threshold": 0.35,
+            "low_confidence_count": 223,
+            "low_confidence_samples": [
+              {
+                "annotation_id": 205,
+                "file_name": "robarm_0076.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2803
+              },
+              {
+                "annotation_id": 261,
+                "file_name": "robarm_0101.jpg",
+                "category": "robotic_arm",
+                "confidence": 0.2804
+              },
+              {
+                "annotation_id": 349,
+                "file_name": "robarm_0133.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2804
+              },
+              {
+                "annotation_id": 263,
+                "file_name": "robarm_0101.jpg",
+                "category": "control_cabinet",
+                "confidence": 0.2805
+              },
+              {
+                "annotation_id": 113,
+                "file_name": "robarm_0041.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2806
+              },
+              {
+                "annotation_id": 338,
+                "file_name": "robarm_0129.jpg",
+                "category": "control_cabinet",
+                "confidence": 0.2809
+              },
+              {
+                "annotation_id": 226,
+                "file_name": "robarm_0086.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2811
+              },
+              {
+                "annotation_id": 198,
+                "file_name": "robarm_0074.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2821
+              },
+              {
+                "annotation_id": 83,
+                "file_name": "robarm_0028.jpg",
+                "category": "control_cabinet",
+                "confidence": 0.2823
+              },
+              {
+                "annotation_id": 21,
+                "file_name": "robarm_0007.jpg",
+                "category": "robotic_gripper",
+                "confidence": 0.2824
+              }
+            ],
+            "duplicate_overlap_count": 0,
+            "duplicate_overlap_samples": [],
+            "suspiciously_small_count": 10,
+            "suspiciously_large_count": 2,
+            "extreme_aspect_ratio_count": 0,
+            "auto_annotation_model": "IDEA-Research/grounding-dino-tiny"
+          }
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "chunk_id": "annotation_quality_audit",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.5187,
+          "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+        },
+        {
+          "chunk_id": "dataset_overview",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.4318,
+          "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+        },
+        {
+          "chunk_id": "dataset_splits",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\train.json | C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\val.json",
+          "score": 0.3025,
+          "text": "Dataset Train/Val Splits: train=145 images / 378 annotations; val=37 images / 98 annotations."
+        },
+        {
+          "chunk_id": "image_batch_19",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.2336,
+          "text": "Image Annotation Batch: img_id=181 robarm_0184.jpg (1280x880): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.49, 0.41] | img_id=182 robarm_0185.jpg (1280x850): 1 anns ['robotic_gripper'], scores=[0.28]"
+        },
+        {
+          "chunk_id": "class_distribution",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.2312,
+          "text": "Category Class Distribution: robotic_arm: 226 (47.48%); control_cabinet: 145 (30.46%); robotic_gripper: 105 (22.06%). Highest annotation category: robotic_arm (226). Imbalance ratio (max/min): 2.152. Normalized entropy: 0.955. Balanced: False."
+        },
+        {
+          "chunk_id": "small_bbox_samples",
+          "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+          "score": 0.1583,
+          "text": "Suspiciously Small Bounding Box Samples: ann_id=113 (robarm_0041.jpg, robotic_gripper, area=2163.83px, 0.1241%); ann_id=99 (robarm_0034.jpg, robotic_gripper, area=1578.67px, 0.1444%); ann_id=442 (robarm_0167.jpg, robotic_gripper, area=2555.9px, 0.2341%); ann_id=125 (robarm_0046.jpg, control_cabinet, area=3940.88px, 0.2614%); ann_id=459 (robarm_0177.jpg, robotic_gripper, area=1974.91px, 0.3227%); ann_id=202 (robarm_0075.jpg, control_cabinet, area=2343.63px, 0.3826%); ann_id=456 (robarm_0175.jpg, robotic_gripper, area=5207.13px, 0.4238%); ann_id=476 (robarm_0185.jpg, robotic_gripper, area=4704.67px, 0.4324%); ann_id=199 (robarm_0074.jpg, control_cabinet, area=2690.85px, 0.4393%); ann_id=388 (robarm_0149.jpg, robotic_gripper, area=5113.2px, 0.4854%)."
+        }
+      ]
+    }
+  ],
+  "tool_call_scenario_1": {
+    "title": "Scenario 1: Bounding-Box Geometry & Small-Object Outlier Audit",
+    "query": "Identify any suspiciously small bounding boxes under 0.5% image area and compute bbox area statistics.",
+    "provider": "grounded-tool-router-fallback",
+    "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: bbox_geometry_outliers, small_bbox_samples, annotation_quality_audit.\n- Bounding Box Stats (`compute_bbox_statistics_and_outliers`): 476 boxes; area(px^2) min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes: 10 (thresh: <400.0 px^2 or <0.50% of image); suspiciously large (>92%): 2; extreme aspect ratio (>8:1): 0.\n  Smallest examples: ann#113 (robarm_0041.jpg, robotic_gripper, 2163.83px^2, 0.1241%); ann#99 (robarm_0034.jpg, robotic_gripper, 1578.67px^2, 0.1444%); ann#442 (robarm_0167.jpg, robotic_gripper, 2555.9px^2, 0.2341%).",
+    "tool_calls": [
+      {
+        "tool": "compute_bbox_statistics_and_outliers",
+        "arguments": {},
+        "output": {
+          "total_boxes": 476,
+          "thresholds": {
+            "small_pixel_threshold": 400.0,
+            "small_area_ratio_threshold": 0.005
+          },
+          "area_px_stats": {
+            "min": 1578.67,
+            "median": 149432.44,
+            "mean": 230449.41,
+            "max": 1309992.01
+          },
+          "relative_area_pct_stats": {
+            "min": 0.1241,
+            "mean": 20.692,
+            "max": 94.166
+          },
+          "suspiciously_small_count": 10,
+          "suspiciously_small_samples": [
+            {
+              "annotation_id": 113,
+              "image_id": 41,
+              "file_name": "robarm_0041.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                695.5,
+                1231.6,
+                56.6,
+                38.2
+              ],
+              "bbox_area_px": 2163.83,
+              "relative_area_pct": 0.1241,
+              "aspect_ratio": 1.48
+            },
+            {
+              "annotation_id": 99,
+              "image_id": 34,
+              "file_name": "robarm_0034.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                305.1,
+                584.0,
+                44.3,
+                35.7
+              ],
+              "bbox_area_px": 1578.67,
+              "relative_area_pct": 0.1444,
+              "aspect_ratio": 1.24
+            },
+            {
+              "annotation_id": 442,
+              "image_id": 165,
+              "file_name": "robarm_0167.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                374.6,
+                428.5,
+                44.6,
+                57.3
+              ],
+              "bbox_area_px": 2555.9,
+              "relative_area_pct": 0.2341,
+              "aspect_ratio": 1.29
+            },
+            {
+              "annotation_id": 125,
+              "image_id": 45,
+              "file_name": "robarm_0046.jpg",
+              "category": "control_cabinet",
+              "bbox": [
+                950.0,
+                319.0,
+                96.8,
+                40.7
+              ],
+              "bbox_area_px": 3940.88,
+              "relative_area_pct": 0.2614,
+              "aspect_ratio": 2.38
+            },
+            {
+              "annotation_id": 459,
+              "image_id": 174,
+              "file_name": "robarm_0177.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                264.4,
+                525.1,
+                44.4,
+                44.5
+              ],
+              "bbox_area_px": 1974.91,
+              "relative_area_pct": 0.3227,
+              "aspect_ratio": 1.0
+            },
+            {
+              "annotation_id": 202,
+              "image_id": 74,
+              "file_name": "robarm_0075.jpg",
+              "category": "control_cabinet",
+              "bbox": [
+                613.6,
+                240.2,
+                46.1,
+                50.9
+              ],
+              "bbox_area_px": 2343.63,
+              "relative_area_pct": 0.3826,
+              "aspect_ratio": 1.1
+            },
+            {
+              "annotation_id": 456,
+              "image_id": 172,
+              "file_name": "robarm_0175.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                367.6,
+                311.1,
+                45.1,
+                115.6
+              ],
+              "bbox_area_px": 5207.13,
+              "relative_area_pct": 0.4238,
+              "aspect_ratio": 2.56
+            },
+            {
+              "annotation_id": 476,
+              "image_id": 182,
+              "file_name": "robarm_0185.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                721.3,
+                469.1,
+                75.5,
+                62.3
+              ],
+              "bbox_area_px": 4704.67,
+              "relative_area_pct": 0.4324,
+              "aspect_ratio": 1.21
+            },
+            {
+              "annotation_id": 199,
+              "image_id": 73,
+              "file_name": "robarm_0074.jpg",
+              "category": "control_cabinet",
+              "bbox": [
+                634.4,
+                241.3,
+                49.3,
+                54.6
+              ],
+              "bbox_area_px": 2690.85,
+              "relative_area_pct": 0.4393,
+              "aspect_ratio": 1.11
+            },
+            {
+              "annotation_id": 388,
+              "image_id": 147,
+              "file_name": "robarm_0149.jpg",
+              "category": "robotic_gripper",
+              "bbox": [
+                460.5,
+                516.9,
+                72.2,
+                70.8
+              ],
+              "bbox_area_px": 5113.2,
+              "relative_area_pct": 0.4854,
+              "aspect_ratio": 1.02
+            }
+          ],
+          "suspiciously_large_count": 2,
+          "suspiciously_large_samples": [
+            {
+              "annotation_id": 206,
+              "image_id": 76,
+              "file_name": "robarm_0077.jpg",
+              "category": "robotic_arm",
+              "bbox": [
+                20.7,
+                9.8,
+                930.5,
+                1054.1
+              ],
+              "bbox_area_px": 980831.98,
+              "relative_area_pct": 94.1659,
+              "aspect_ratio": 1.13
+            },
+            {
+              "annotation_id": 399,
+              "image_id": 151,
+              "file_name": "robarm_0153.jpg",
+              "category": "robotic_arm",
+              "bbox": [
+                46.8,
+                22.4,
+                908.7,
+                1247.6
+              ],
+              "bbox_area_px": 1133693.04,
+              "relative_area_pct": 92.2602,
+              "aspect_ratio": 1.37
+            }
+          ],
+          "extreme_aspect_ratio_count": 0,
+          "extreme_aspect_ratio_samples": []
+        }
+      }
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "bbox_geometry_outliers",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.7675,
+        "text": "Bounding Box Statistics: total boxes=476, pixel area min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes (<400.0 px or <0.50% area): 10. Suspiciously large boxes (>92% image): 2. Extreme aspect ratio (>8:1): 0."
+      },
+      {
+        "chunk_id": "small_bbox_samples",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.5566,
+        "text": "Suspiciously Small Bounding Box Samples: ann_id=113 (robarm_0041.jpg, robotic_gripper, area=2163.83px, 0.1241%); ann_id=99 (robarm_0034.jpg, robotic_gripper, area=1578.67px, 0.1444%); ann_id=442 (robarm_0167.jpg, robotic_gripper, area=2555.9px, 0.2341%); ann_id=125 (robarm_0046.jpg, control_cabinet, area=3940.88px, 0.2614%); ann_id=459 (robarm_0177.jpg, robotic_gripper, area=1974.91px, 0.3227%); ann_id=202 (robarm_0075.jpg, control_cabinet, area=2343.63px, 0.3826%); ann_id=456 (robarm_0175.jpg, robotic_gripper, area=5207.13px, 0.4238%); ann_id=476 (robarm_0185.jpg, robotic_gripper, area=4704.67px, 0.4324%); ann_id=199 (robarm_0074.jpg, control_cabinet, area=2690.85px, 0.4393%); ann_id=388 (robarm_0149.jpg, robotic_gripper, area=5113.2px, 0.4854%)."
+      },
+      {
+        "chunk_id": "annotation_quality_audit",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.4169,
+        "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+      },
+      {
+        "chunk_id": "image_batch_4",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.303,
+        "text": "Image Annotation Batch: img_id=31 robarm_0031.jpg (1280x853): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.44, 0.49, 0.3] | img_id=32 robarm_0032.jpg (1280x943): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.45, 0.32, 0.36, 0.33] | img_id=33 robarm_0033.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.38, 0.33, 0.3] | img_id=34 robarm_0034.jpg (1280x854): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.52, 0.34, 0.4] | img_id=35 robarm_0035.jpg (960x1280): 1 anns ['robotic_arm'], scores=[0.36] | img_id=36 robarm_0036.jpg (960x692): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.32, 0.35] | img_id=37 robarm_0037.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.44, 0.62] | img_id=38 robarm_0038.jpg (960x540): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.4, 0.35, 0.34, 0.33] | img_id=39 robarm_0039.jpg (1280x720): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.38, 0.4] | img_id=40 robarm_0040.jpg (1280x720): 1 anns ['robotic_arm'], scores=[0.39]"
+      },
+      {
+        "chunk_id": "image_batch_1",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.3011,
+        "text": "Image Annotation Batch: img_id=1 robarm_0001.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.41] | img_id=2 robarm_0002.jpg (1280x970): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.39, 0.38, 0.33] | img_id=3 robarm_0003.jpg (960x623): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.37, 0.29, 0.29, 0.29, 0.29] | img_id=4 robarm_0004.jpg (900x808): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.53, 0.36] | img_id=5 robarm_0005.jpg (1280x720): 3 anns ['control_cabinet', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.33, 0.3] | img_id=6 robarm_0006.jpg (660x440): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.45, 0.39] | img_id=7 robarm_0007.jpg (960x480): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.4, 0.29, 0.34, 0.28, 0.34] | img_id=8 robarm_0008.jpg (960x480): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.47, 0.38] | img_id=9 robarm_0009.jpg (960x480): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.33, 0.36] | img_id=10 robarm_0010.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.47, 0.38, 0.31]"
+      },
+      {
+        "chunk_id": "image_batch_16",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+        "score": 0.2943,
+        "text": "Image Annotation Batch: img_id=151 robarm_0153.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.35, 0.31, 0.34] | img_id=152 robarm_0154.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.33, 0.29, 0.3, 0.49] | img_id=153 robarm_0155.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.42, 0.54] | img_id=154 robarm_0156.jpg (1280x687): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'robotic_arm'], scores=[0.33, 0.3, 0.3, 0.3] | img_id=155 robarm_0157.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.37, 0.34, 0.51] | img_id=156 robarm_0158.jpg (960x665): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.41, 0.29, 0.35] | img_id=157 robarm_0159.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.36, 0.3, 0.4] | img_id=158 robarm_0160.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.38, 0.3] | img_id=159 robarm_0161.jpg (1280x960): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.31, 0.34, 0.29] | img_id=160 robarm_0162.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.56, 0.35, 0.3]"
+      }
+    ]
+  },
+  "tool_call_scenario_2": {
+    "title": "Scenario 2: Class Imbalance & Training Convergence Cross-Audit",
+    "query": "Check if the dataset class distribution is balanced and audit whether final training loss converged without errors.",
+    "provider": "grounded-tool-router-fallback",
+    "answer": "Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).\nRetrieved FAISS chunks: training_epochs_26_to_30, training_epochs_11_to_15, training_epochs_16_to_20.\n- Class Distribution (`analyze_class_distribution`): robotic_arm: 226 (47.48%), control_cabinet: 145 (30.46%), robotic_gripper: 105 (22.06%). Highest category is `robotic_arm` (226 annotations). Imbalance ratio=2.152, normalized_entropy=0.955, balanced=False.\n- Annotation Quality (`audit_annotation_quality`): duplicate_overlaps(IoU>=0.75)=0, low_confidence(<0.35)=223, suspiciously_small=10, suspiciously_large=2, missing_segmentations=0, zero_annotation_images=0.\n- Training Metrics (`analyze_training_metrics`): completed 32 epochs (early_stopped=True). Final epoch (32): train_loss=10.5712, val_loss=11.94853, val_mAP50=0.0932, val_mean_iou=0.6801. Best checkpoint at epoch 24: val_loss=11.5629, val_mAP50=0.0604.",
+    "tool_calls": [
+      {
+        "tool": "analyze_class_distribution",
+        "arguments": {},
+        "output": {
+          "total_annotations": 476,
+          "highest_category": "robotic_arm",
+          "highest_count": 226,
+          "imbalance_ratio_max_to_min": 2.152,
+          "normalized_entropy": 0.955,
+          "is_balanced": false,
+          "distribution": [
+            {
+              "category": "robotic_arm",
+              "count": 226,
+              "percentage": 47.48
+            },
+            {
+              "category": "control_cabinet",
+              "count": 145,
+              "percentage": 30.46
+            },
+            {
+              "category": "robotic_gripper",
+              "count": 105,
+              "percentage": 22.06
+            }
+          ]
+        }
+      },
+      {
+        "tool": "audit_annotation_quality",
+        "arguments": {},
+        "output": {
+          "total_images": 182,
+          "total_annotations": 476,
+          "images_with_zero_annotations": 0,
+          "missing_segmentation_count": 0,
+          "low_confidence_threshold": 0.35,
+          "low_confidence_count": 223,
+          "low_confidence_samples": [
+            {
+              "annotation_id": 205,
+              "file_name": "robarm_0076.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2803
+            },
+            {
+              "annotation_id": 261,
+              "file_name": "robarm_0101.jpg",
+              "category": "robotic_arm",
+              "confidence": 0.2804
+            },
+            {
+              "annotation_id": 349,
+              "file_name": "robarm_0133.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2804
+            },
+            {
+              "annotation_id": 263,
+              "file_name": "robarm_0101.jpg",
+              "category": "control_cabinet",
+              "confidence": 0.2805
+            },
+            {
+              "annotation_id": 113,
+              "file_name": "robarm_0041.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2806
+            },
+            {
+              "annotation_id": 338,
+              "file_name": "robarm_0129.jpg",
+              "category": "control_cabinet",
+              "confidence": 0.2809
+            },
+            {
+              "annotation_id": 226,
+              "file_name": "robarm_0086.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2811
+            },
+            {
+              "annotation_id": 198,
+              "file_name": "robarm_0074.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2821
+            },
+            {
+              "annotation_id": 83,
+              "file_name": "robarm_0028.jpg",
+              "category": "control_cabinet",
+              "confidence": 0.2823
+            },
+            {
+              "annotation_id": 21,
+              "file_name": "robarm_0007.jpg",
+              "category": "robotic_gripper",
+              "confidence": 0.2824
+            }
+          ],
+          "duplicate_overlap_count": 0,
+          "duplicate_overlap_samples": [],
+          "suspiciously_small_count": 10,
+          "suspiciously_large_count": 2,
+          "extreme_aspect_ratio_count": 0,
+          "auto_annotation_model": "IDEA-Research/grounding-dino-tiny"
+        }
+      },
+      {
+        "tool": "analyze_training_metrics",
+        "arguments": {},
+        "output": {
+          "device": "cuda",
+          "architecture": {
+            "model_name": "RoboticArmDetector (Custom 2-Scale Residual-SE FPN)",
+            "total_parameters": 7245088,
+            "trainable_parameters": 7245088,
+            "conv2d_layers": 56,
+            "residual_blocks": 9,
+            "base_channels": 32,
+            "num_classes": 3,
+            "strides": [
+              16,
+              32
+            ]
+          },
+          "epochs_completed": 32,
+          "early_stopped": true,
+          "best_epoch": 24,
+          "best_val_loss": 11.5629,
+          "final_epoch_metrics": {
+            "epoch": 32,
+            "lr": 3.81e-05,
+            "train_loss": 10.5712,
+            "train_obj_loss": 1.82772,
+            "train_box_loss": 0.94442,
+            "train_cls_loss": 1.46245,
+            "val_loss": 11.94853,
+            "val_obj_loss": 2.05781,
+            "val_box_loss": 1.05537,
+            "val_cls_loss": 1.70405,
+            "val_mAP50": 0.0932,
+            "val_precision": 0.3191,
+            "val_recall": 0.1531,
+            "val_f1": 0.2069,
+            "val_mean_iou": 0.6801,
+            "epoch_time_sec": 3.73
+          },
+          "best_epoch_metrics": {
+            "epoch": 24,
+            "lr": 0.0003087,
+            "train_loss": 10.94106,
+            "train_obj_loss": 1.91289,
+            "train_box_loss": 0.948,
+            "train_cls_loss": 1.58352,
+            "val_loss": 11.5629,
+            "val_obj_loss": 1.9334,
+            "val_box_loss": 1.0333,
+            "val_cls_loss": 1.68639,
+            "val_mAP50": 0.0604,
+            "val_precision": 0.3333,
+            "val_recall": 0.1429,
+            "val_f1": 0.2,
+            "val_mean_iou": 0.6633,
+            "epoch_time_sec": 3.8
+          },
+          "train_loss_reduction": 60.185,
+          "val_loss_reduction": 3.8957,
+          "final_generalization_gap": 1.3773,
+          "total_training_time_sec": 136.41
+        }
+      }
+    ],
+    "retrieved_chunks": [
+      {
+        "chunk_id": "training_epochs_26_to_30",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4463,
+        "text": "Training Epoch History: ep26: tr_loss=11.08225, val_loss=11.70186, mAP50=0.0998, mIoU=0.6478, lr=0.0002222 | ep27: tr_loss=10.47737, val_loss=12.05065, mAP50=0.0795, mIoU=0.635, lr=0.0001828 | ep28: tr_loss=10.91233, val_loss=12.18934, mAP50=0.0577, mIoU=0.708, lr=0.0001464 | ep29: tr_loss=11.07616, val_loss=12.19548, mAP50=0.0719, mIoU=0.6466, lr=0.0001135 | ep30: tr_loss=10.25756, val_loss=12.1256, mAP50=0.0719, mIoU=0.689, lr=8.43e-05"
+      },
+      {
+        "chunk_id": "training_epochs_11_to_15",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4423,
+        "text": "Training Epoch History: ep11: tr_loss=13.31932, val_loss=17.98959, mAP50=0.0255, mIoU=0.6419, lr=0.0008865 | ep12: tr_loss=12.98737, val_loss=14.12502, mAP50=0.0109, mIoU=0.6447, lr=0.0008536 | ep13: tr_loss=13.32018, val_loss=15.6083, mAP50=0.0148, mIoU=0.6487, lr=0.0008172 | ep14: tr_loss=12.65715, val_loss=15.15481, mAP50=0.0118, mIoU=0.6781, lr=0.0007778 | ep15: tr_loss=12.33083, val_loss=13.05379, mAP50=0.0398, mIoU=0.5909, lr=0.0007357"
+      },
+      {
+        "chunk_id": "training_epochs_16_to_20",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4416,
+        "text": "Training Epoch History: ep16: tr_loss=12.63401, val_loss=13.18137, mAP50=0.0177, mIoU=0.5896, lr=0.0006913 | ep17: tr_loss=11.84596, val_loss=12.59171, mAP50=0.013, mIoU=0.6127, lr=0.0006451 | ep18: tr_loss=11.98749, val_loss=12.08637, mAP50=0.0559, mIoU=0.5867, lr=0.0005975 | ep19: tr_loss=11.19777, val_loss=12.02414, mAP50=0.0294, mIoU=0.6134, lr=0.000549 | ep20: tr_loss=11.51523, val_loss=13.01714, mAP50=0.0411, mIoU=0.6409, lr=0.0005"
+      },
+      {
+        "chunk_id": "training_epochs_21_to_25",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4415,
+        "text": "Training Epoch History: ep21: tr_loss=11.31154, val_loss=12.05824, mAP50=0.0779, mIoU=0.6647, lr=0.000451 | ep22: tr_loss=11.37384, val_loss=11.88164, mAP50=0.03, mIoU=0.6215, lr=0.0004025 | ep23: tr_loss=10.98289, val_loss=11.78153, mAP50=0.047, mIoU=0.648, lr=0.0003549 | ep24: tr_loss=10.94106, val_loss=11.5629, mAP50=0.0604, mIoU=0.6633, lr=0.0003087 | ep25: tr_loss=10.83576, val_loss=11.85903, mAP50=0.0708, mIoU=0.6172, lr=0.0002643"
+      },
+      {
+        "chunk_id": "training_epochs_6_to_10",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4409,
+        "text": "Training Epoch History: ep6: tr_loss=18.58793, val_loss=326.88004, mAP50=0.0029, mIoU=0.6205, lr=0.0009904 | ep7: tr_loss=16.84751, val_loss=25.51922, mAP50=0.0029, mIoU=0.5207, lr=0.0009785 | ep8: tr_loss=14.77773, val_loss=47.1423, mAP50=0.0108, mIoU=0.5709, lr=0.0009619 | ep9: tr_loss=14.52265, val_loss=13.46187, mAP50=0.0131, mIoU=0.5504, lr=0.000941 | ep10: tr_loss=13.11213, val_loss=13.38188, mAP50=0.0049, mIoU=0.5938, lr=0.0009157"
+      },
+      {
+        "chunk_id": "training_epochs_1_to_5",
+        "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+        "score": 0.4398,
+        "text": "Training Epoch History: ep1: tr_loss=70.75625, val_loss=15.84422, mAP50=0.0024, mIoU=0.5556, lr=0.0003333 | ep2: tr_loss=27.10365, val_loss=643.45892, mAP50=0.0057, mIoU=0.5473, lr=0.0006667 | ep3: tr_loss=22.51013, val_loss=18.6217, mAP50=0.0115, mIoU=0.5817, lr=0.001 | ep4: tr_loss=20.54958, val_loss=17.27578, mAP50=0.0049, mIoU=0.5474, lr=0.001 | ep5: tr_loss=19.90273, val_loss=283.61486, mAP50=0.0011, mIoU=0.5555, lr=0.0009976"
+      }
+    ]
+  }
+}

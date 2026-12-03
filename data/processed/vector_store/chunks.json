@@ -1,0 +1,167 @@
+[
+  {
+    "chunk_id": "dataset_overview",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Dataset Overview: 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet). Average annotations per image: 2.615. Schema valid: True. Images with zero annotations: 0."
+  },
+  {
+    "chunk_id": "class_distribution",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Category Class Distribution: robotic_arm: 226 (47.48%); control_cabinet: 145 (30.46%); robotic_gripper: 105 (22.06%). Highest annotation category: robotic_arm (226). Imbalance ratio (max/min): 2.152. Normalized entropy: 0.955. Balanced: False."
+  },
+  {
+    "chunk_id": "bbox_geometry_outliers",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Bounding Box Statistics: total boxes=476, pixel area min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes (<400.0 px or <0.50% area): 10. Suspiciously large boxes (>92% image): 2. Extreme aspect ratio (>8:1): 0."
+  },
+  {
+    "chunk_id": "small_bbox_samples",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Suspiciously Small Bounding Box Samples: ann_id=113 (robarm_0041.jpg, robotic_gripper, area=2163.83px, 0.1241%); ann_id=99 (robarm_0034.jpg, robotic_gripper, area=1578.67px, 0.1444%); ann_id=442 (robarm_0167.jpg, robotic_gripper, area=2555.9px, 0.2341%); ann_id=125 (robarm_0046.jpg, control_cabinet, area=3940.88px, 0.2614%); ann_id=459 (robarm_0177.jpg, robotic_gripper, area=1974.91px, 0.3227%); ann_id=202 (robarm_0075.jpg, control_cabinet, area=2343.63px, 0.3826%); ann_id=456 (robarm_0175.jpg, robotic_gripper, area=5207.13px, 0.4238%); ann_id=476 (robarm_0185.jpg, robotic_gripper, area=4704.67px, 0.4324%); ann_id=199 (robarm_0074.jpg, control_cabinet, area=2690.85px, 0.4393%); ann_id=388 (robarm_0149.jpg, robotic_gripper, area=5113.2px, 0.4854%)."
+  },
+  {
+    "chunk_id": "annotation_quality_audit",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Annotation Quality Audit (model=IDEA-Research/grounding-dino-tiny): duplicate overlapping boxes (IoU>=0.75)=0, low confidence annotations (<0.35)=223, missing segmentations=0, zero-annotation images=0."
+  },
+  {
+    "chunk_id": "image_batch_1",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=1 robarm_0001.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.41] | img_id=2 robarm_0002.jpg (1280x970): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.39, 0.38, 0.33] | img_id=3 robarm_0003.jpg (960x623): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.37, 0.29, 0.29, 0.29, 0.29] | img_id=4 robarm_0004.jpg (900x808): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.53, 0.36] | img_id=5 robarm_0005.jpg (1280x720): 3 anns ['control_cabinet', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.33, 0.3] | img_id=6 robarm_0006.jpg (660x440): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.45, 0.39] | img_id=7 robarm_0007.jpg (960x480): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.4, 0.29, 0.34, 0.28, 0.34] | img_id=8 robarm_0008.jpg (960x480): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.47, 0.38] | img_id=9 robarm_0009.jpg (960x480): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.33, 0.36] | img_id=10 robarm_0010.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.47, 0.38, 0.31]"
+  },
+  {
+    "chunk_id": "image_batch_2",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=11 robarm_0011.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.31, 0.28, 0.33, 0.29] | img_id=12 robarm_0012.jpg (1280x890): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.5, 0.39, 0.35, 0.33, 0.39] | img_id=13 robarm_0013.jpg (1280x851): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.29] | img_id=14 robarm_0014.jpg (1280x1120): 4 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.35, 0.31, 0.29] | img_id=15 robarm_0015.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.49, 0.37, 0.66] | img_id=16 robarm_0016.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.35, 0.3, 0.59] | img_id=17 robarm_0017.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.44, 0.29, 0.32, 0.42] | img_id=18 robarm_0018.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.36, 0.32, 0.3, 0.51] | img_id=19 robarm_0019.jpg (1280x853): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.45, 0.36] | img_id=20 robarm_0020.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.41, 0.31, 0.43]"
+  },
+  {
+    "chunk_id": "image_batch_3",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=21 robarm_0021.jpg (1280x848): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.29, 0.36] | img_id=22 robarm_0022.jpg (1280x795): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.35, 0.36] | img_id=23 robarm_0023.jpg (1280x720): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.3, 0.33, 0.35] | img_id=24 robarm_0024.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.36] | img_id=25 robarm_0025.jpg (1280x827): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.45, 0.32, 0.3, 0.3, 0.59] | img_id=26 robarm_0026.jpg (837x605): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.43, 0.39, 0.46] | img_id=27 robarm_0027.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.4, 0.37] | img_id=28 robarm_0028.jpg (1280x854): 1 anns ['control_cabinet'], scores=[0.28] | img_id=29 robarm_0029.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.38, 0.38, 0.42] | img_id=30 robarm_0030.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.33]"
+  },
+  {
+    "chunk_id": "image_batch_4",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=31 robarm_0031.jpg (1280x853): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.44, 0.49, 0.3] | img_id=32 robarm_0032.jpg (1280x943): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.45, 0.32, 0.36, 0.33] | img_id=33 robarm_0033.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.38, 0.33, 0.3] | img_id=34 robarm_0034.jpg (1280x854): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.52, 0.34, 0.4] | img_id=35 robarm_0035.jpg (960x1280): 1 anns ['robotic_arm'], scores=[0.36] | img_id=36 robarm_0036.jpg (960x692): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.32, 0.35] | img_id=37 robarm_0037.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.44, 0.62] | img_id=38 robarm_0038.jpg (960x540): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.4, 0.35, 0.34, 0.33] | img_id=39 robarm_0039.jpg (1280x720): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.38, 0.4] | img_id=40 robarm_0040.jpg (1280x720): 1 anns ['robotic_arm'], scores=[0.39]"
+  },
+  {
+    "chunk_id": "image_batch_5",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=41 robarm_0041.jpg (1280x1362): 3 anns ['robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.28, 0.37, 0.35] | img_id=42 robarm_0042.jpg (1280x882): 1 anns ['robotic_arm'], scores=[0.38] | img_id=43 robarm_0044.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.55, 0.35, 0.32, 0.28] | img_id=44 robarm_0045.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.55, 0.34, 0.34] | img_id=45 robarm_0046.jpg (1280x1178): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.29] | img_id=46 robarm_0047.jpg (1280x849): 1 anns ['control_cabinet'], scores=[0.34] | img_id=47 robarm_0048.jpg (1280x720): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.49, 0.32] | img_id=48 robarm_0049.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.39, 0.63] | img_id=49 robarm_0050.jpg (1280x1036): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.71, 0.33] | img_id=50 robarm_0051.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.32, 0.47, 0.4]"
+  },
+  {
+    "chunk_id": "image_batch_6",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=51 robarm_0052.jpg (960x675): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.42, 0.29, 0.31, 0.31, 0.37, 0.33] | img_id=52 robarm_0053.jpg (1280x959): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.45, 0.37, 0.31, 0.56, 0.42] | img_id=53 robarm_0054.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.38] | img_id=54 robarm_0055.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.32, 0.29, 0.52] | img_id=55 robarm_0056.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.39, 0.28, 0.31] | img_id=56 robarm_0057.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.38, 0.3, 0.31] | img_id=57 robarm_0058.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.32, 0.3, 0.29, 0.58] | img_id=58 robarm_0059.jpg (1280x852): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.38, 0.29] | img_id=59 robarm_0060.jpg (1280x885): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.34, 0.33, 0.73] | img_id=60 robarm_0061.jpg (1280x852): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.36, 0.6]"
+  },
+  {
+    "chunk_id": "image_batch_7",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=61 robarm_0062.jpg (1280x852): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.29, 0.32, 0.3] | img_id=62 robarm_0063.jpg (1280x852): 1 anns ['robotic_arm'], scores=[0.3] | img_id=63 robarm_0064.jpg (1280x852): 1 anns ['robotic_arm'], scores=[0.38] | img_id=64 robarm_0065.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.4, 0.35] | img_id=65 robarm_0066.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.49, 0.49] | img_id=66 robarm_0067.jpg (1280x854): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.29, 0.33] | img_id=67 robarm_0068.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.42, 0.32] | img_id=68 robarm_0069.jpg (1280x836): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.33, 0.4, 0.38] | img_id=69 robarm_0070.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.3] | img_id=70 robarm_0071.jpg (1280x964): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.35, 0.29, 0.46]"
+  },
+  {
+    "chunk_id": "image_batch_8",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=71 robarm_0072.jpg (960x638): 4 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.48, 0.33, 0.3, 0.38] | img_id=72 robarm_0073.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.63, 0.34, 0.52] | img_id=73 robarm_0074.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.47, 0.28, 0.56] | img_id=74 robarm_0075.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.47, 0.33, 0.46] | img_id=75 robarm_0076.jpg (960x638): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.51, 0.3, 0.28] | img_id=76 robarm_0077.jpg (960x1085): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.51, 0.42, 0.38] | img_id=77 robarm_0078.jpg (1280x764): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.31, 0.55] | img_id=78 robarm_0079.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.29, 0.3, 0.38] | img_id=79 robarm_0080.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.3] | img_id=80 robarm_0081.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.37, 0.3]"
+  },
+  {
+    "chunk_id": "image_batch_9",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=81 robarm_0082.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.41, 0.31, 0.4] | img_id=82 robarm_0083.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.35, 0.48] | img_id=83 robarm_0084.jpg (960x1280): 1 anns ['robotic_arm'], scores=[0.38] | img_id=84 robarm_0085.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.46] | img_id=85 robarm_0086.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.58, 0.28] | img_id=86 robarm_0087.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.51, 0.35, 0.38] | img_id=87 robarm_0088.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.46, 0.4] | img_id=88 robarm_0089.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.44, 0.3, 0.3] | img_id=89 robarm_0090.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.37, 0.43] | img_id=90 robarm_0091.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.4, 0.29]"
+  },
+  {
+    "chunk_id": "image_batch_10",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=91 robarm_0092.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.48, 0.33] | img_id=92 robarm_0093.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.44, 0.41] | img_id=93 robarm_0094.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.44, 0.32, 0.29] | img_id=94 robarm_0095.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.52, 0.3] | img_id=95 robarm_0096.jpg (960x1280): 1 anns ['robotic_arm'], scores=[0.49] | img_id=96 robarm_0097.jpg (960x1280): 4 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.42, 0.31, 0.3, 0.34] | img_id=97 robarm_0098.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.46, 0.31] | img_id=98 robarm_0099.jpg (1280x851): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.32, 0.33] | img_id=99 robarm_0100.jpg (960x1280): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.44, 0.34, 0.33] | img_id=100 robarm_0101.jpg (960x1280): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.49, 0.28, 0.31, 0.28]"
+  },
+  {
+    "chunk_id": "image_batch_11",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=101 robarm_0102.jpg (1280x960): 1 anns ['robotic_gripper'], scores=[0.29] | img_id=102 robarm_0103.jpg (1280x917): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.44, 0.31, 0.57] | img_id=103 robarm_0104.jpg (1280x756): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.38, 0.3, 0.69] | img_id=104 robarm_0105.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.31, 0.83] | img_id=105 robarm_0106.jpg (1280x819): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.31, 0.49] | img_id=106 robarm_0107.jpg (1280x836): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper'], scores=[0.38, 0.36, 0.37, 0.35] | img_id=107 robarm_0108.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.31] | img_id=108 robarm_0109.jpg (960x1280): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.36, 0.31] | img_id=109 robarm_0110.jpg (1280x854): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.37, 0.34, 0.45, 0.29] | img_id=110 robarm_0111.jpg (960x661): 5 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.36, 0.31, 0.32, 0.46, 0.37]"
+  },
+  {
+    "chunk_id": "image_batch_12",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=111 robarm_0112.jpg (960x540): 6 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'robotic_gripper', 'robotic_gripper', 'robotic_gripper'], scores=[0.46, 0.34, 0.33, 0.38, 0.31, 0.31] | img_id=112 robarm_0113.jpg (1280x853): 1 anns ['robotic_arm'], scores=[0.45] | img_id=113 robarm_0114.jpg (1280x800): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.56, 0.28] | img_id=114 robarm_0115.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.31, 0.46, 0.34] | img_id=115 robarm_0116.jpg (1280x853): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.39, 0.39, 0.43, 0.31] | img_id=116 robarm_0117.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet'], scores=[0.53, 0.32, 0.31, 0.83] | img_id=117 robarm_0118.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.41, 0.35] | img_id=118 robarm_0119.jpg (1280x854): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.41, 0.39] | img_id=119 robarm_0120.jpg (1280x1328): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.58, 0.31] | img_id=120 robarm_0121.jpg (1280x853): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.62, 0.69]"
+  },
+  {
+    "chunk_id": "image_batch_13",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=121 robarm_0122.jpg (1280x922): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.48, 0.37, 0.31] | img_id=122 robarm_0123.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.59] | img_id=123 robarm_0124.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.45, 0.3] | img_id=124 robarm_0125.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.43, 0.29] | img_id=125 robarm_0126.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.5, 0.28, 0.44] | img_id=126 robarm_0127.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.44, 0.29] | img_id=127 robarm_0128.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.51, 0.36] | img_id=128 robarm_0129.jpg (1280x720): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.48, 0.34, 0.28] | img_id=129 robarm_0130.jpg (720x1280): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.41, 0.29, 0.29, 0.45] | img_id=130 robarm_0131.jpg (1280x853): 1 anns ['robotic_arm'], scores=[0.46]"
+  },
+  {
+    "chunk_id": "image_batch_14",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=131 robarm_0132.jpg (1280x854): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.51, 0.4, 0.39] | img_id=132 robarm_0133.jpg (900x1600): 5 anns ['robotic_arm', 'robotic_gripper', 'robotic_gripper', 'control_cabinet', 'control_cabinet'], scores=[0.38, 0.29, 0.28, 0.41, 0.35] | img_id=133 robarm_0134.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.31] | img_id=134 robarm_0136.jpg (1280x851): 2 anns ['robotic_gripper', 'control_cabinet'], scores=[0.3, 0.65] | img_id=135 robarm_0137.jpg (600x450): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.44, 0.35, 0.35] | img_id=136 robarm_0138.jpg (1280x854): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.5, 0.29, 0.38] | img_id=137 robarm_0139.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.39, 0.57] | img_id=138 robarm_0140.jpg (1280x853): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.34, 0.32, 0.31, 0.28] | img_id=139 robarm_0141.jpg (1280x856): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.29, 0.29, 0.52] | img_id=140 robarm_0142.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.44, 0.28, 0.32]"
+  },
+  {
+    "chunk_id": "image_batch_15",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=141 robarm_0143.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.34, 0.34] | img_id=142 robarm_0144.jpg (960x1280): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.39, 0.29, 0.41, 0.4] | img_id=143 robarm_0145.jpg (1280x853): 1 anns ['robotic_arm'], scores=[0.4] | img_id=144 robarm_0146.jpg (1280x853): 1 anns ['robotic_arm'], scores=[0.31] | img_id=145 robarm_0147.jpg (1280x853): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.39, 0.31] | img_id=146 robarm_0148.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.4, 0.39, 0.34] | img_id=147 robarm_0149.jpg (1280x823): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.37, 0.37, 0.44, 0.46] | img_id=148 robarm_0150.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.36, 0.36] | img_id=149 robarm_0151.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.45, 0.29, 0.56] | img_id=150 robarm_0152.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.48, 0.29, 0.44, 0.3]"
+  },
+  {
+    "chunk_id": "image_batch_16",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=151 robarm_0153.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper'], scores=[0.35, 0.31, 0.34] | img_id=152 robarm_0154.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.33, 0.29, 0.3, 0.49] | img_id=153 robarm_0155.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.42, 0.54] | img_id=154 robarm_0156.jpg (1280x687): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'robotic_arm'], scores=[0.33, 0.3, 0.3, 0.3] | img_id=155 robarm_0157.jpg (1280x960): 3 anns ['robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.37, 0.34, 0.51] | img_id=156 robarm_0158.jpg (960x665): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.41, 0.29, 0.35] | img_id=157 robarm_0159.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.36, 0.3, 0.4] | img_id=158 robarm_0160.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.38, 0.3] | img_id=159 robarm_0161.jpg (1280x960): 3 anns ['robotic_arm', 'control_cabinet', 'control_cabinet'], scores=[0.31, 0.34, 0.29] | img_id=160 robarm_0162.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.56, 0.35, 0.3]"
+  },
+  {
+    "chunk_id": "image_batch_17",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=161 robarm_0163.jpg (960x1280): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.54, 0.45, 0.29] | img_id=162 robarm_0164.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.28] | img_id=163 robarm_0165.jpg (1280x960): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.39, 0.29, 0.28, 0.37] | img_id=164 robarm_0166.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.34, 0.3] | img_id=165 robarm_0167.jpg (1280x853): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.36, 0.34, 0.35, 0.33] | img_id=166 robarm_0168.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.71] | img_id=167 robarm_0169.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.5, 0.34] | img_id=168 robarm_0170.jpg (1280x853): 4 anns ['robotic_arm', 'robotic_arm', 'robotic_arm', 'control_cabinet'], scores=[0.31, 0.29, 0.29, 0.32] | img_id=169 robarm_0171.jpg (1280x960): 1 anns ['robotic_gripper'], scores=[0.29] | img_id=170 robarm_0172.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_arm'], scores=[0.36, 0.32]"
+  },
+  {
+    "chunk_id": "image_batch_18",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=171 robarm_0174.jpg (1280x960): 1 anns ['robotic_arm'], scores=[0.45] | img_id=172 robarm_0175.jpg (1280x960): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.4, 0.38] | img_id=173 robarm_0176.jpg (1280x1059): 1 anns ['robotic_arm'], scores=[0.35] | img_id=174 robarm_0177.jpg (908x674): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.36, 0.29] | img_id=175 robarm_0178.jpg (960x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.3, 0.29] | img_id=176 robarm_0179.jpg (1280x960): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.51, 0.43] | img_id=177 robarm_0180.jpg (1280x834): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.35, 0.48] | img_id=178 robarm_0181.jpg (800x729): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.3, 0.3, 0.38] | img_id=179 robarm_0182.jpg (1280x853): 3 anns ['robotic_arm', 'robotic_gripper', 'control_cabinet'], scores=[0.57, 0.38, 0.38] | img_id=180 robarm_0183.jpg (960x1280): 2 anns ['robotic_arm', 'robotic_gripper'], scores=[0.52, 0.29]"
+  },
+  {
+    "chunk_id": "image_batch_19",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\annotations\\instances_robarm.json",
+    "text": "Image Annotation Batch: img_id=181 robarm_0184.jpg (1280x880): 2 anns ['robotic_arm', 'control_cabinet'], scores=[0.49, 0.41] | img_id=182 robarm_0185.jpg (1280x850): 1 anns ['robotic_gripper'], scores=[0.28]"
+  },
+  {
+    "chunk_id": "dataset_splits",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\train.json | C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\data\\splits\\val.json",
+    "text": "Dataset Train/Val Splits: train=145 images / 378 annotations; val=37 images / 98 annotations."
+  },
+  {
+    "chunk_id": "training_summary",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Phase 2 Training Summary: model=RoboticArmDetector (Custom 2-Scale Residual-SE FPN), params=7245088, device=cuda, epochs_completed=32, early_stopped=True, best_epoch=24 (val_loss=11.5629, mAP50=0.0604, mean_iou=0.6633). Final epoch (32): train_loss=10.5712, val_loss=11.94853, val_mAP50=0.0932, val_mean_iou=0.6801, lr=3.81e-05."
+  },
+  {
+    "chunk_id": "training_epochs_1_to_5",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep1: tr_loss=70.75625, val_loss=15.84422, mAP50=0.0024, mIoU=0.5556, lr=0.0003333 | ep2: tr_loss=27.10365, val_loss=643.45892, mAP50=0.0057, mIoU=0.5473, lr=0.0006667 | ep3: tr_loss=22.51013, val_loss=18.6217, mAP50=0.0115, mIoU=0.5817, lr=0.001 | ep4: tr_loss=20.54958, val_loss=17.27578, mAP50=0.0049, mIoU=0.5474, lr=0.001 | ep5: tr_loss=19.90273, val_loss=283.61486, mAP50=0.0011, mIoU=0.5555, lr=0.0009976"
+  },
+  {
+    "chunk_id": "training_epochs_6_to_10",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep6: tr_loss=18.58793, val_loss=326.88004, mAP50=0.0029, mIoU=0.6205, lr=0.0009904 | ep7: tr_loss=16.84751, val_loss=25.51922, mAP50=0.0029, mIoU=0.5207, lr=0.0009785 | ep8: tr_loss=14.77773, val_loss=47.1423, mAP50=0.0108, mIoU=0.5709, lr=0.0009619 | ep9: tr_loss=14.52265, val_loss=13.46187, mAP50=0.0131, mIoU=0.5504, lr=0.000941 | ep10: tr_loss=13.11213, val_loss=13.38188, mAP50=0.0049, mIoU=0.5938, lr=0.0009157"
+  },
+  {
+    "chunk_id": "training_epochs_11_to_15",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep11: tr_loss=13.31932, val_loss=17.98959, mAP50=0.0255, mIoU=0.6419, lr=0.0008865 | ep12: tr_loss=12.98737, val_loss=14.12502, mAP50=0.0109, mIoU=0.6447, lr=0.0008536 | ep13: tr_loss=13.32018, val_loss=15.6083, mAP50=0.0148, mIoU=0.6487, lr=0.0008172 | ep14: tr_loss=12.65715, val_loss=15.15481, mAP50=0.0118, mIoU=0.6781, lr=0.0007778 | ep15: tr_loss=12.33083, val_loss=13.05379, mAP50=0.0398, mIoU=0.5909, lr=0.0007357"
+  },
+  {
+    "chunk_id": "training_epochs_16_to_20",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep16: tr_loss=12.63401, val_loss=13.18137, mAP50=0.0177, mIoU=0.5896, lr=0.0006913 | ep17: tr_loss=11.84596, val_loss=12.59171, mAP50=0.013, mIoU=0.6127, lr=0.0006451 | ep18: tr_loss=11.98749, val_loss=12.08637, mAP50=0.0559, mIoU=0.5867, lr=0.0005975 | ep19: tr_loss=11.19777, val_loss=12.02414, mAP50=0.0294, mIoU=0.6134, lr=0.000549 | ep20: tr_loss=11.51523, val_loss=13.01714, mAP50=0.0411, mIoU=0.6409, lr=0.0005"
+  },
+  {
+    "chunk_id": "training_epochs_21_to_25",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep21: tr_loss=11.31154, val_loss=12.05824, mAP50=0.0779, mIoU=0.6647, lr=0.000451 | ep22: tr_loss=11.37384, val_loss=11.88164, mAP50=0.03, mIoU=0.6215, lr=0.0004025 | ep23: tr_loss=10.98289, val_loss=11.78153, mAP50=0.047, mIoU=0.648, lr=0.0003549 | ep24: tr_loss=10.94106, val_loss=11.5629, mAP50=0.0604, mIoU=0.6633, lr=0.0003087 | ep25: tr_loss=10.83576, val_loss=11.85903, mAP50=0.0708, mIoU=0.6172, lr=0.0002643"
+  },
+  {
+    "chunk_id": "training_epochs_26_to_30",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep26: tr_loss=11.08225, val_loss=11.70186, mAP50=0.0998, mIoU=0.6478, lr=0.0002222 | ep27: tr_loss=10.47737, val_loss=12.05065, mAP50=0.0795, mIoU=0.635, lr=0.0001828 | ep28: tr_loss=10.91233, val_loss=12.18934, mAP50=0.0577, mIoU=0.708, lr=0.0001464 | ep29: tr_loss=11.07616, val_loss=12.19548, mAP50=0.0719, mIoU=0.6466, lr=0.0001135 | ep30: tr_loss=10.25756, val_loss=12.1256, mAP50=0.0719, mIoU=0.689, lr=8.43e-05"
+  },
+  {
+    "chunk_id": "training_epochs_31_to_32",
+    "source": "C:\\Users\\LENOVO\\Desktop\\Ai Intern Assignment\\augle-ai-intern-assignment\\logs\\training_metrics.json",
+    "text": "Training Epoch History: ep31: tr_loss=10.62327, val_loss=11.86891, mAP50=0.0959, mIoU=0.6754, lr=5.9e-05 | ep32: tr_loss=10.5712, val_loss=11.94853, mAP50=0.0932, mIoU=0.6801, lr=3.81e-05"
+  }
+]

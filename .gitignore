@@ -1,0 +1,50 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Browser caches & Playwright artifacts
+.playwright/
+ms-playwright/
+
+# Vector DB & HuggingFace local caches
+.cache/
+huggingface_cache/
+
+# Large raw/processed binary image datasets (reproducible via collect_and_annotate.py)
+data/raw/*.jpg
+data/raw/*.jpeg
+data/raw/*.png
+data/raw/*.webp
+data/processed/*.jpg
+data/processed/*.jpeg
+data/processed/*.png
+data/processed/*.npy
+
+# Large intermediate checkpoints (keep best_model.pt tracked or via Git LFS)
+models/checkpoints/epoch_*.pt
+models/checkpoints/last_model.pt
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+!logs/training.log
+!logs/phase1_collection.log
+!logs/auditor.log
+logs/.mplconfig/
