@@ -428,21 +428,24 @@ class AgenticDataAuditor:
 
         api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
         client = genai.Client(api_key=api_key)
-        model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+        model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
         context_block = "\n".join(f"[{r['chunk_id']}] {r['text']}" for r in retrieved)
 
         tool_funcs = list(TOOL_REGISTRY.values())
         tool_calls_log: list[dict[str, Any]] = []
-        prompt = (
-            "You are an AI Data Auditing Engineer. Use the provided Python tools to verify exact "
-            "dataset and training statistics and combine them with the retrieved RAG context. "
-            "Never fabricate numbers.\n\n"
-            f"Retrieved Context:\n{context_block}\n\nQuestion: {query}"
+        system_instruction = (
+            "You are an AI Data Auditing Engineer for the Industrial Robotic Arms dataset and PyTorch training pipeline. "
+            "Whenever the user asks about the dataset, bounding boxes, categories, annotation quality, or training metrics, "
+            "you MUST call the appropriate Python auditing tool(s) first to compute live exact statistics rather than relying "
+            "only on retrieved text summaries. Never invent numbers. If the question is unrelated to the dataset or training, "
+            "briefly state that you are a dataset/training auditor and decline off-topic queries."
         )
+        prompt = f"Retrieved RAG Context:\n{context_block}\n\nUser Question: {query}"
 
         # Manual tool loop with automatic function execution disabled so we capture full tool call traces
         contents: list[Any] = [prompt]
         config = types.GenerateContentConfig(
+            system_instruction=system_instruction,
             tools=tool_funcs,
             temperature=0.0,
             automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),

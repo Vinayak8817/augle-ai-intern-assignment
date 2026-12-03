@@ -109,3 +109,129 @@ Retrieved FAISS chunks: annotation_quality_audit, dataset_overview, dataset_spli
 ----------------------------------------------------------------------
 2026-12-03 15:29:41 | INFO     | llm_auditor | Saved Phase 3 auditor demo results to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\logs\auditor_demo_output.json
 2026-12-03 15:30:14 | INFO     | llm_auditor | Built FAISS index with 9 chunks (dim=384) at C:\Users\LENOVO\AppData\Local\Temp\pytest-of-LENOVO\pytest-2\test_rag_auditor_retrieval_and0\vector_store
+2026-12-03 16:21:43 | INFO     | llm_auditor | Built FAISS index with 9 chunks (dim=384) at C:\Users\LENOVO\AppData\Local\Temp\pytest-of-LENOVO\pytest-5\test_rag_auditor_retrieval_and0\vector_store
+2026-12-03 16:22:31 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:22:31 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:22:31 | INFO     | llm_auditor | Q: How many images are present in the dataset?
+Provider: grounded-tool-router-fallback
+Tools called: ['parse_coco_summary']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: dataset_splits, dataset_overview, image_batch_19.
+- Dataset Summary (`parse_coco_summary`): 182 images, 476 annotations across 3 categories (robotic_arm, robotic_gripper, control_cabinet), avg 2.615 annotations/image, schema_valid=True.
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Q: Which category has the highest number of annotations?
+Provider: grounded-tool-router-fallback
+Tools called: ['analyze_class_distribution']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: dataset_overview, class_distribution, dataset_splits.
+- Class Distribution (`analyze_class_distribution`): robotic_arm: 226 (47.48%), control_cabinet: 145 (30.46%), robotic_gripper: 105 (22.06%). Highest category is `robotic_arm` (226 annotations). Imbalance ratio=2.152, normalized_entropy=0.955, balanced=False.
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Q: Are there suspiciously small bounding boxes?
+Provider: grounded-tool-router-fallback
+Tools called: ['compute_bbox_statistics_and_outliers']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: bbox_geometry_outliers, small_bbox_samples, annotation_quality_audit.
+- Bounding Box Stats (`compute_bbox_statistics_and_outliers`): 476 boxes; area(px^2) min=1578.67, median=149432.44, mean=230449.41, max=1309992.01. Suspiciously small boxes: 10 (thresh: <400.0 px^2 or <0.50% of image); suspiciously large (>92%): 2; extreme aspect ratio (>8:1): 0.
+  Smallest examples: ann#113 (robarm_0041.jpg, robotic_gripper, 2163.83px^2, 0.1241%); ann#99 (robarm_0034.jpg, robotic_gripper, 1578.67px^2, 0.1444%); ann#442 (robarm_0167.jpg, robotic_gripper, 2555.9px^2, 0.2341%).
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Q: Is the dataset class distribution balanced?
+Provider: grounded-tool-router-fallback
+Tools called: ['analyze_class_distribution']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: class_distribution, dataset_splits, dataset_overview.
+- Class Distribution (`analyze_class_distribution`): robotic_arm: 226 (47.48%), control_cabinet: 145 (30.46%), robotic_gripper: 105 (22.06%). Highest category is `robotic_arm` (226 annotations). Imbalance ratio=2.152, normalized_entropy=0.955, balanced=False.
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Q: What was the training loss during the final epoch?
+Provider: grounded-tool-router-fallback
+Tools called: ['analyze_training_metrics']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: training_epochs_31_to_32, training_epochs_26_to_30, training_epochs_21_to_25.
+- Training Metrics (`analyze_training_metrics`): completed 32 epochs (early_stopped=True). Final epoch (32): train_loss=10.5712, val_loss=11.94853, val_mAP50=0.0932, val_mean_iou=0.6801. Best checkpoint at epoch 24: val_loss=11.5629, val_mAP50=0.0604.
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Q: Are there any potential annotation errors?
+Provider: grounded-tool-router-fallback
+Tools called: ['audit_annotation_quality']
+Answer:
+Mode: Grounded Tool-Router + FAISS RAG Fallback (no external LLM API key configured).
+Retrieved FAISS chunks: annotation_quality_audit, dataset_overview, dataset_splits.
+- Annotation Quality (`audit_annotation_quality`): duplicate_overlaps(IoU>=0.75)=0, low_confidence(<0.35)=223, suspiciously_small=10, suspiciously_large=2, missing_segmentations=0, zero_annotation_images=0.
+----------------------------------------------------------------------
+2026-12-03 16:22:32 | INFO     | llm_auditor | Saved Phase 3 auditor demo results to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\logs\auditor_demo_output.json
+2026-12-03 16:23:09 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:23:09 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:24:55 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:24:55 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:24:58 | WARNING  | llm_auditor | Gemini tool-calling failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}); falling back.
+2026-12-03 16:25:50 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:25:50 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:26:45 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:26:45 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:27:34 | INFO     | llm_auditor | Loaded SentenceTransformer embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-03 16:27:34 | INFO     | llm_auditor | Loaded FAISS index (33 chunks) from C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\data\processed\vector_store
+2026-12-03 16:27:42 | INFO     | llm_auditor | Q: How many images are present in the dataset?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['parse_coco_summary']
+Answer:
+There are **182** images present in the dataset (with a total of 476 annotations across 3 categories: `robotic_arm`, `robotic_gripper`, and `control_cabinet`).
+----------------------------------------------------------------------
+2026-12-03 16:27:45 | INFO     | llm_auditor | Q: Which category has the highest number of annotations?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['analyze_class_distribution']
+Answer:
+The category with the highest number of annotations is **`robotic_arm`** with a total of **226** annotations (representing 47.48% of the dataset).
+----------------------------------------------------------------------
+2026-12-03 16:27:52 | INFO     | llm_auditor | Q: Are there suspiciously small bounding boxes?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['compute_bbox_statistics_and_outliers']
+Answer:
+Yes, there are **10** suspiciously small bounding boxes detected in the dataset (out of 476 total bounding boxes) based on a threshold of $<0.50\%$ relative image area or $<400$ pixels. 
+
+Here are some examples of the smallest bounding boxes identified:
+- **Annotation ID 113** (`robarm_0041.jpg`): `robotic_gripper`, area = 2,163.83 px (0.12% of image)
+- **Annotation ID 99** (`robarm_0034.jpg`): `robotic_gripper`, area = 1,578.67 px (0.14% of image)
+- **Annotation ID 442** (`robarm_0167.jpg`): `robotic_gripper`, area = 2,555.90 px (0.23% of image)
+- **Annotation ID 125** (`robarm_0046.jpg`): `control_cabinet`, area = 3,940.88 px (0.26% of image)
+- **Annotation ID 459** (`robarm_0177.jpg`): `robotic_gripper`, area = 1,974.91 px (0.32% of image)
+----------------------------------------------------------------------
+2026-12-03 16:27:54 | INFO     | llm_auditor | Q: Is the dataset class distribution balanced?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['analyze_class_distribution']
+Answer:
+No, the dataset class distribution is **not balanced** (`is_balanced: False`). 
+
+Here are the live exact statistics for the category distribution across the 476 total annotations:
+* **`robotic_arm`**: 226 annotations (47.48%)
+* **`control_cabinet`**: 145 annotations (30.46%)
+* **`robotic_gripper`**: 105 annotations (22.06%)
+
+**Imbalance Metrics:**
+* **Imbalance Ratio (Max / Min):** 2.152 (`robotic_arm` is more than twice as frequent as `robotic_gripper`).
+* **Normalized Entropy:** 0.955
+----------------------------------------------------------------------
+2026-12-03 16:28:01 | INFO     | llm_auditor | Q: What was the training loss during the final epoch?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['analyze_training_metrics']
+Answer:
+Based on the training metrics analysis tool, during the final epoch (Epoch 32), the training loss (`train_loss`) was **10.5712** (with a validation loss of 11.94853).
+----------------------------------------------------------------------
+2026-12-03 16:28:04 | INFO     | llm_auditor | Q: Are there any potential annotation errors?
+Provider: gemini:gemini-3.5-flash-lite
+Tools called: ['audit_annotation_quality']
+Answer:
+Based on the live annotation quality audit of the Industrial Robotic Arms dataset, here are the potential annotation errors and quality flags identified:
+
+1. **Low Confidence Annotations (< 0.35 threshold):** There are **223** annotations with low confidence scores assigned by the auto-annotation model (`IDEA-Research/grounding-dino-tiny`). These instances (e.g., `robarm_0076.jpg`, `robarm_0101.jpg`) warrant manual review to verify object boundaries and class labels.
+2. **Suspiciously Small Bounding Boxes:** There are **10** bounding boxes flagged as suspiciously small (e.g., areas under 0.5% of the image frame, such as `robarm_0041.jpg` and `robarm_0034.jpg`), which should be checked for truncation or false positives.
+3. **Suspiciously Large Bounding Boxes:** There are **2** bounding boxes flagged as unusually large.
+4. **Duplicate Overlaps (IoU >= 0.75):** **0** duplicate overlapping boxes found.
+5. **Zero-Annotation Images:** **0** images have missing annotations.
+----------------------------------------------------------------------
+2026-12-03 16:28:18 | INFO     | llm_auditor | Saved Phase 3 auditor demo results to C:\Users\LENOVO\Desktop\Ai Intern Assignment\augle-ai-intern-assignment\logs\auditor_demo_output.json
+2026-12-03 16:28:39 | INFO     | llm_auditor | Built FAISS index with 9 chunks (dim=384) at C:\Users\LENOVO\AppData\Local\Temp\pytest-of-LENOVO\pytest-7\test_rag_auditor_retrieval_and0\vector_store
+2026-12-03 16:28:40 | WARNING  | llm_auditor | Gemini tool-calling failed ([Errno 11001] getaddrinfo failed); falling back.
+2026-12-03 16:28:40 | WARNING  | llm_auditor | Gemini tool-calling failed ([Errno 11001] getaddrinfo failed); falling back.

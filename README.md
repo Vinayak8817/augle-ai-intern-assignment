@@ -148,7 +148,7 @@ Copy-Item .env.example .env
 ```
 
 - `OPENAI_API_KEY`: Enables native OpenAI function calling (`gpt-4o-mini` by default).
-- `GEMINI_API_KEY`: Enables native Google Gemini function calling (`gemini-2.5-flash` by default).
+- `GEMINI_API_KEY`: Enables native Google Gemini function calling (`gemini-3.5-flash-lite` by default).
 - `LLM_PROVIDER=auto`: Uses OpenAI if `OPENAI_API_KEY` is set, else Gemini if `GEMINI_API_KEY` is set, else falls back transparently to `grounded-tool-router-fallback`, which executes the exact same FAISS retrieval and Python auditing tools without fabricating numbers.
 - **Security:** `.env` is excluded in `.gitignore`. No API keys or secrets are hardcoded or committed.
 
@@ -327,42 +327,42 @@ Executed on `NVIDIA GeForce RTX 4050 Laptop GPU` (`seed=42`, `batch_size=8`, `32
 
 ## 20. Sample Auditor Questions and Responses
 
-All outputs below are directly from `logs/auditor_demo_output.json` (`provider: grounded-tool-router-fallback` with `sentence-transformers/all-MiniLM-L6-v2` FAISS retrieval and real Python tool execution):
+All outputs below are directly from `logs/auditor_demo_output.json` executed live with **`provider: gemini:gemini-3.5-flash-lite`**, `sentence-transformers/all-MiniLM-L6-v2` FAISS retrieval, and native Python tool calling:
 
 1. **Q:** *How many images are present in the dataset?*  
    **Tools:** `parse_coco_summary` | **Chunks:** `dataset_splits`, `dataset_overview`, `image_batch_19`  
-   **Answer:** 182 images, 476 annotations across 3 categories (`robotic_arm`, `robotic_gripper`, `control_cabinet`), avg `2.615` annotations/image, `schema_valid=True`.
+   **Answer:** 182 images present in the dataset (476 total annotations across 3 categories: `robotic_arm`, `robotic_gripper`, `control_cabinet`; `schema_valid=True`).
 
 2. **Q:** *Which category has the highest number of annotations?*  
    **Tools:** `analyze_class_distribution` | **Chunks:** `dataset_overview`, `class_distribution`, `dataset_splits`  
-   **Answer:** `robotic_arm` has the highest count (**226** annotations, `47.48%`), followed by `control_cabinet` (`145`, `30.46%`) and `robotic_gripper` (`105`, `22.06%`).
+   **Answer:** `robotic_arm` has the highest count (**226** annotations, `47.48%` of the dataset).
 
 3. **Q:** *Are there suspiciously small bounding boxes?*  
    **Tools:** `compute_bbox_statistics_and_outliers` | **Chunks:** `bbox_geometry_outliers`, `small_bbox_samples`, `annotation_quality_audit`  
-   **Answer:** Yes — **10** boxes fall below `<400 px^2` or `<0.50%` relative image area (e.g., `ann#113` in `robarm_0041.jpg`, `robotic_gripper`, `2163.83 px^2`, `0.1241%`; `ann#99` in `robarm_0034.jpg`, `robotic_gripper`, `1578.67 px^2`, `0.1444%`).
+   **Answer:** Yes — **10** boxes fall below `<400 px^2` or `<0.50%` relative image area (e.g., `ann#113` in `robarm_0041.jpg`, `robotic_gripper`, `2,163.83 px^2`, `0.12%`; `ann#99` in `robarm_0034.jpg`, `robotic_gripper`, `1,578.67 px^2`, `0.14%`).
 
 4. **Q:** *Is the dataset class distribution balanced?*  
    **Tools:** `analyze_class_distribution` | **Chunks:** `class_distribution`, `dataset_splits`, `dataset_overview`  
-   **Answer:** **No** (`is_balanced=False`). Max-to-min imbalance ratio is `2.152` (`226 / 105`), though normalized Shannon entropy is high (`0.955`).
+   **Answer:** **No** (`is_balanced=False`). `robotic_arm`: 226 (`47.48%`), `control_cabinet`: 145 (`30.46%`), `robotic_gripper`: 105 (`22.06%`); max-to-min imbalance ratio is `2.152`, normalized Shannon entropy is `0.955`.
 
 5. **Q:** *What was the training loss during the final epoch?*  
    **Tools:** `analyze_training_metrics` | **Chunks:** `training_epochs_31_to_32`, `training_epochs_26_to_30`, `training_epochs_21_to_25`  
-   **Answer:** Final epoch (**Epoch 32**, early-stopped): `train_loss=10.5712`, `val_loss=11.94853`, `val_mAP50=0.0932`, `val_mean_iou=0.6801`. Best checkpoint was Epoch 24 (`val_loss=11.5629`).
+   **Answer:** During the final epoch (**Epoch 32**, early-stopped), `train_loss=10.5712` (`val_loss=11.94853`, `val_mAP50=0.0932`, `val_mean_iou=0.6801`; best checkpoint at Epoch 24 with `val_loss=11.5629`).
 
 6. **Q:** *Are there any potential annotation errors?*  
    **Tools:** `audit_annotation_quality` | **Chunks:** `annotation_quality_audit`, `dataset_overview`, `dataset_splits`  
-   **Answer:** Zero duplicate overlapping boxes (`IoU>=0.75`), zero missing segmentations, and zero unannotated images, **but 223 annotations have zero-shot confidence `<0.35`**, 10 are suspiciously small (`<0.5%`), and 2 exceed `92%` image area.
+   **Answer:** Zero duplicate overlapping boxes (`IoU>=0.75`) and zero unannotated images, **but 223 annotations have zero-shot confidence `<0.35`**, 10 are suspiciously small (`<0.5%`), and 2 exceed `92%` image area.
 
 ### Two Distinct Multi-Tool Call Scenarios
 
 - **Scenario 1 — Bounding-Box Geometry & Small-Object Outlier Audit:**  
   - *Query:* `"Identify any suspiciously small bounding boxes under 0.5% image area and compute bbox area statistics."`  
-  - *Tool Executed:* `compute_bbox_statistics_and_outliers()`  
-  - *Result:* Returned min (`1578.67 px^2`), median (`149432.44 px^2`), mean (`230449.41 px^2`), max (`1309992.01 px^2`) across 476 boxes, and enumerated all 10 small-area outliers with exact pixel coordinates.
+  - *Tool Executed:* `compute_bbox_statistics_and_outliers(small_area_ratio_threshold=0.005)`  
+  - *Result:* Returned min (`1,578.67 px^2`), median (`149,432.44 px^2`), mean (`230,449.41 px^2`), max (`1,309,992.01 px^2`) across 476 boxes, and enumerated all 10 small-area outliers with exact file names and coordinates.
 - **Scenario 2 — Class Imbalance & Training Convergence Cross-Audit:**  
   - *Query:* `"Check if the dataset class distribution is balanced and audit whether final training loss converged without errors."`  
-  - *Tools Executed:* `analyze_class_distribution()`, `audit_annotation_quality()`, `analyze_training_metrics()`  
-  - *Result:* Cross-referenced class imbalance (`ratio=2.152`), zero-shot confidence warnings (`223 < 0.35`), and Phase 2 convergence (`train_loss` reduced by `60.185`, `val_loss` reduced by `3.8957`, final generalization gap `1.3773`).
+  - *Tools Executed:* `analyze_class_distribution()`, `analyze_training_metrics()`  
+  - *Result:* Cross-referenced class imbalance (`ratio=2.152`, `robotic_gripper` underrepresented at `22.06%`) with Phase 2 convergence (`train_loss` dropped `60.19%` from epoch 1 to 32 without NaN/Inf instability, generalization gap `1.377`, `val_mAP50=0.0932`).
 
 ---
 
@@ -370,4 +370,4 @@ All outputs below are directly from `logs/auditor_demo_output.json` (`provider: 
 
 - **From-Scratch Dataset Scale:** Training a 7.2M-parameter detector from random initialization on 145 images limits `mAP@0.5` (`0.0932`) compared to larger datasets; collecting 1,000+ images, adding mosaic/mixup augmentations, and multi-anchor/CIoU assignment would substantially boost recall.
 - **Zero-Shot Label Noise:** As surfaced by the Phase 3 auditor, 223 Grounding DINO boxes have confidence in `[0.28, 0.35)` and occasional industrial-cell CAD diagrams appear in Wikimedia categories. Integrating human-in-the-loop active filtering or raising confidence thresholds with multi-prompt ensembling would tighten ground-truth purity.
-- **Cloud LLM Execution:** Because no `OPENAI_API_KEY` or `GEMINI_API_KEY` was configured in the execution environment, Phase 3 ran via the transparent `grounded-tool-router-fallback`. Supplying either key in `.env` immediately activates native LLM tool calling over the exact same `TOOL_SCHEMAS`.
+- **Offline Fallback Support:** When `.env` has no `OPENAI_API_KEY` or `GEMINI_API_KEY`, `llm_auditor.py` transparently falls back to `grounded-tool-router-fallback` so every Python auditing tool remains executable offline without fabricating numbers.
